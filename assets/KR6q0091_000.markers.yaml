@@ -1,0 +1,885 @@
+canonical_identifier: bkk:krp/KR6q0091/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6q0091_T_000-0397b, 'n': 0397b, ed: T, source_xml_id: T48.2015.0397b}
+  - {type: line-break, offset: 0, content: '', id: KR6q0091_T_000-0397b01, ed: T, 'n': 0397b01}
+  - {type: line-break, offset: 0, content: '', id: KR6q0091_T_000-0397b02, ed: T, 'n': 0397b02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6q0091_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6q0091_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6q0091_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '2', id: KR6q0091_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '0', id: KR6q0091_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '1', id: KR6q0091_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '5', id: KR6q0091_T_000-bkkpn7}
+  - {type: line-break, offset: 0, content: '', id: KR6q0091_T_000-0397b03, ed: T, 'n': 0397b03}
+  - {type: line-break, offset: 6, content: '', id: KR6q0091_T_000-0397b04, ed: T, 'n': 0397b04}
+  - {type: line-break, offset: 6, content: '', id: KR6q0091_T_000-0397b05, ed: T, 'n': 0397b05}
+  - {type: xml-element, offset: 6, content: '', id: pT48p0397b0501, name: p, role: open, attrs: {'xml:id': pT48p0397b0501}}
+  - {type: punctuation, offset: 11, content: 。, id: KR6q0091_T_000-bkkpn8}
+  - {type: punctuation, offset: 15, content: 。, id: KR6q0091_T_000-bkkpn9}
+  - {type: variant, offset: 15, length: 1, content: 鳴J09_p0359a02, 大: 嗚}
+  - {type: punctuation, offset: 19, content: 。, id: KR6q0091_T_000-bkkpn10}
+  - {type: line-break, offset: 23, content: '', id: KR6q0091_T_000-0397b06, ed: T, 'n': 0397b06}
+  - {type: punctuation, offset: 26, content: 。, id: KR6q0091_T_000-bkkpn11}
+  - {type: punctuation, offset: 34, content: 。, id: KR6q0091_T_000-bkkpn12}
+  - {type: variant, offset: 34, length: 34, content: 若宿生未聞。今聞必不信。或信而不解。雖人人等有佛性。今現有不信不悟者。是此類也, 甲: ''}
+  - {type: punctuation, offset: 40, content: 。, id: KR6q0091_T_000-bkkpn13}
+  - {type: line-break, offset: 40, content: '', id: KR6q0091_T_000-0397b07, ed: T, 'n': 0397b07}
+  - {type: punctuation, offset: 45, content: 。, id: KR6q0091_T_000-bkkpn14}
+  - {type: punctuation, offset: 50, content: 。, id: KR6q0091_T_000-bkkpn15}
+  - {type: punctuation, offset: 54, content: 。, id: KR6q0091_T_000-bkkpn16}
+  - {type: line-break, offset: 57, content: '', id: KR6q0091_T_000-0397b08, ed: T, 'n': 0397b08}
+  - {type: punctuation, offset: 58, content: 。, id: KR6q0091_T_000-bkkpn17}
+  - {type: punctuation, offset: 68, content: 。, id: KR6q0091_T_000-bkkpn18}
+  - {type: punctuation, offset: 72, content: 。, id: KR6q0091_T_000-bkkpn19}
+  - {type: line-break, offset: 74, content: '', id: KR6q0091_T_000-0397b09, ed: T, 'n': 0397b09}
+  - {type: punctuation, offset: 76, content: 。, id: KR6q0091_T_000-bkkpn20}
+  - {type: variant, offset: 84, length: 16, content: 信自心本不虛妄本。不變異故曰真如。故, 甲: ''}
+  - {type: punctuation, offset: 86, content: 。, id: KR6q0091_T_000-bkkpn21}
+  - {type: line-break, offset: 91, content: '', id: KR6q0091_T_000-0397b10, ed: T, 'n': 0397b10}
+  - {type: punctuation, offset: 92, content: 。, id: KR6q0091_T_000-bkkpn22}
+  - {type: punctuation, offset: 96, content: 。, id: KR6q0091_T_000-bkkpn23}
+  - {type: punctuation, offset: 103, content: 。, id: KR6q0091_T_000-bkkpn24}
+  - {type: line-break, offset: 108, content: '', id: KR6q0091_T_000-0397b11, ed: T, 'n': 0397b11}
+  - {type: punctuation, offset: 110, content: 。, id: KR6q0091_T_000-bkkpn25}
+  - {type: punctuation, offset: 116, content: 。, id: KR6q0091_T_000-bkkpn26}
+  - {type: punctuation, offset: 122, content: 。, id: KR6q0091_T_000-bkkpn27}
+  - {type: variant, offset: 122, length: 1, content: 禪J09nB144_p0363c8, 大: 彈}
+  - {type: line-break, offset: 125, content: '', id: KR6q0091_T_000-0397b12, ed: T, 'n': 0397b12}
+  - {type: punctuation, offset: 130, content: 。, id: KR6q0091_T_000-bkkpn28}
+  - {type: punctuation, offset: 136, content: 。, id: KR6q0091_T_000-bkkpn29}
+  - {type: punctuation, offset: 142, content: 。, id: KR6q0091_T_000-bkkpn30}
+  - {type: line-break, offset: 142, content: '', id: KR6q0091_T_000-0397b13, ed: T, 'n': 0397b13}
+  - {type: punctuation, offset: 146, content: 。, id: KR6q0091_T_000-bkkpn31}
+  - {type: punctuation, offset: 150, content: 。, id: KR6q0091_T_000-bkkpn32}
+  - {type: punctuation, offset: 157, content: 。, id: KR6q0091_T_000-bkkpn33}
+  - {type: line-break, offset: 159, content: '', id: KR6q0091_T_000-0397b14, ed: T, 'n': 0397b14}
+  - {type: punctuation, offset: 172, content: 。, id: KR6q0091_T_000-bkkpn34}
+  - {type: variant, offset: 175, length: 6, content: 成此第一重也, 甲: ''}
+  - {type: punctuation, offset: 176, content: 。, id: KR6q0091_T_000-bkkpn35}
+  - {type: line-break, offset: 176, content: '', id: KR6q0091_T_000-0397b15, ed: T, 'n': 0397b15}
+  - {type: punctuation, offset: 182, content: 。, id: KR6q0091_T_000-bkkpn36}
+  - {type: punctuation, offset: 186, content: 。, id: KR6q0091_T_000-bkkpn37}
+  - {type: line-break, offset: 193, content: '', id: KR6q0091_T_000-0397b16, ed: T, 'n': 0397b16}
+  - {type: punctuation, offset: 198, content: 。, id: KR6q0091_T_000-bkkpn38}
+  - {type: punctuation, offset: 203, content: 。, id: KR6q0091_T_000-bkkpn39}
+  - {type: variant, offset: 206, length: 1, content: 悟, 甲: ''}
+  - {type: punctuation, offset: 207, content: 。, id: KR6q0091_T_000-bkkpn40}
+  - {type: line-break, offset: 210, content: '', id: KR6q0091_T_000-0397b17, ed: T, 'n': 0397b17}
+  - {type: punctuation, offset: 211, content: 。, id: KR6q0091_T_000-bkkpn41}
+  - {type: punctuation, offset: 215, content: 。, id: KR6q0091_T_000-bkkpn42}
+  - {type: punctuation, offset: 219, content: 。, id: KR6q0091_T_000-bkkpn43}
+  - {type: substitution, offset: 219, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4465}}
+  - {type: line-break, offset: 227, content: '', id: KR6q0091_T_000-0397b18, ed: T, 'n': 0397b18}
+  - {type: punctuation, offset: 228, content: 。, id: KR6q0091_T_000-bkkpn44}
+  - {type: punctuation, offset: 238, content: 。, id: KR6q0091_T_000-bkkpn45}
+  - {type: line-break, offset: 244, content: '', id: KR6q0091_T_000-0397b19, ed: T, 'n': 0397b19}
+  - {type: punctuation, offset: 246, content: 。, id: KR6q0091_T_000-bkkpn46}
+  - {type: punctuation, offset: 254, content: 。, id: KR6q0091_T_000-bkkpn47}
+  - {type: punctuation, offset: 261, content: 。, id: KR6q0091_T_000-bkkpn48}
+  - {type: line-break, offset: 261, content: '', id: KR6q0091_T_000-0397b20, ed: T, 'n': 0397b20}
+  - {type: punctuation, offset: 265, content: 。, id: KR6q0091_T_000-bkkpn49}
+  - {type: variant, offset: 269, length: 6, content: 以上三心開發, 甲: ''}
+  - {type: punctuation, offset: 273, content: 。, id: KR6q0091_T_000-bkkpn50}
+  - {type: punctuation, offset: 277, content: 。, id: KR6q0091_T_000-bkkpn51}
+  - {type: line-break, offset: 278, content: '', id: KR6q0091_T_000-0397b21, ed: T, 'n': 0397b21}
+  - {type: variant, offset: 280, length: 4, content: 出楞伽經, 甲: ''}
+  - {type: punctuation, offset: 285, content: 。, id: KR6q0091_T_000-bkkpn52}
+  - {type: punctuation, offset: 293, content: 。, id: KR6q0091_T_000-bkkpn53}
+  - {type: line-break, offset: 295, content: '', id: KR6q0091_T_000-0397b22, ed: T, 'n': 0397b22}
+  - {type: variant, offset: 296, length: 4, content: 涅槃等經, 甲: ''}
+  - {type: variant, offset: 306, length: 2, content: 三發, 甲: 三者}
+  - {type: punctuation, offset: 307, content: 。, id: KR6q0091_T_000-bkkpn54}
+  - {type: line-break, offset: 312, content: '', id: KR6q0091_T_000-0397b23, ed: T, 'n': 0397b23}
+  - {type: variant, offset: 312, length: 31, content: 梵網經心地法門品云。是諸佛之本源。是菩薩道之根本。是大眾諸佛子之根本, 甲: ''}
+  - {type: punctuation, offset: 317, content: 。, id: KR6q0091_T_000-bkkpn55}
+  - {type: punctuation, offset: 323, content: 。, id: KR6q0091_T_000-bkkpn56}
+  - {type: punctuation, offset: 327, content: 。, id: KR6q0091_T_000-bkkpn57}
+  - {type: variant, offset: 328, length: 12, content: 等者貪欲嗔恚懈怠散亂愚癡, 甲: ''}
+  - {type: line-break, offset: 329, content: '', id: KR6q0091_T_000-0397b24, ed: T, 'n': 0397b24}
+  - {type: punctuation, offset: 343, content: 。, id: KR6q0091_T_000-bkkpn58}
+  - {type: xml-element, offset: 343, content: '', id: pT48p0397b0501_end, name: p, role: close, attrs: {'xml:id': pT48p0397b0501}}
+  - {type: line-break, offset: 343, content: '', id: KR6q0091_T_000-0397b25, ed: T, 'n': 0397b25}
+  - {type: line-break, offset: 343, content: '', id: KR6q0091_T_000-0397b26, ed: T, 'n': 0397b26}
+  - {type: line-break, offset: 343, content: '', id: KR6q0091_T_000-0397b27, ed: T, 'n': 0397b27}
+  - {type: line-break, offset: 349, content: '', id: KR6q0091_T_000-0397b28, ed: T, 'n': 0397b28}
+  - {type: line-break, offset: 349, content: '', id: KR6q0091_T_000-0397b29, ed: T, 'n': 0397b29}
+  - {type: xml-element, offset: 349, content: '', id: pT48p0397b2901, name: p, role: open, attrs: {'xml:id': pT48p0397b2901}}
+  - {type: punctuation, offset: 353, content: 。, id: KR6q0091_T_000-bkkpn59}
+  - {type: punctuation, offset: 362, content: 。, id: KR6q0091_T_000-bkkpn60}
+  - {type: page-break, offset: 366, content: '', id: KR6q0091_T_000-0397c, 'n': 0397c, ed: T, source_xml_id: T48.2015.0397c}
+  - {type: line-break, offset: 366, content: '', id: KR6q0091_T_000-0397c01, ed: T, 'n': 0397c01}
+  - {type: variant, offset: 367, length: 22, content: 初發心時。已約教理觀二執空。今即定慧力觀自覺空也, 甲: ''}
+  - {type: punctuation, offset: 369, content: 。, id: KR6q0091_T_000-bkkpn61}
+  - {type: variant, offset: 369, length: 1, content: 諸, 甲: 經}
+  - {type: punctuation, offset: 374, content: 。, id: KR6q0091_T_000-bkkpn62}
+  - {type: punctuation, offset: 378, content: 。, id: KR6q0091_T_000-bkkpn63}
+  - {type: punctuation, offset: 382, content: 。, id: KR6q0091_T_000-bkkpn64}
+  - {type: line-break, offset: 383, content: '', id: KR6q0091_T_000-0397c02, ed: T, 'n': 0397c02}
+  - {type: punctuation, offset: 387, content: 。, id: KR6q0091_T_000-bkkpn65}
+  - {type: punctuation, offset: 391, content: 。, id: KR6q0091_T_000-bkkpn66}
+  - {type: variant, offset: 393, length: 4, content: 證我空五, 甲: ''}
+  - {type: punctuation, offset: 397, content: 。, id: KR6q0091_T_000-bkkpn67}
+  - {type: line-break, offset: 399, content: '', id: KR6q0091_T_000-0397c03, ed: T, 'n': 0397c03}
+  - {type: punctuation, offset: 400, content: 。, id: KR6q0091_T_000-bkkpn68}
+  - {type: variant, offset: 401, length: 18, content: 證法空六色不異空空不異色。故常空常幻也, 甲: ''}
+  - {type: substitution, offset: 401, original: 覈, replacement: 核, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0893}}
+  - {type: punctuation, offset: 404, content: 。, id: KR6q0091_T_000-bkkpn69}
+  - {type: punctuation, offset: 410, content: 。, id: KR6q0091_T_000-bkkpn70}
+  - {type: punctuation, offset: 414, content: 。, id: KR6q0091_T_000-bkkpn71}
+  - {type: line-break, offset: 416, content: '', id: KR6q0091_T_000-0397c04, ed: T, 'n': 0397c04}
+  - {type: punctuation, offset: 418, content: 。, id: KR6q0091_T_000-bkkpn72}
+  - {type: punctuation, offset: 425, content: 。, id: KR6q0091_T_000-bkkpn73}
+  - {type: variant, offset: 428, length: 23, content: 迷時不知從自心變。故不自在。今因二空智達之故融通也, 甲: ''}
+  - {type: line-break, offset: 433, content: '', id: KR6q0091_T_000-0397c05, ed: T, 'n': 0397c05}
+  - {type: punctuation, offset: 435, content: 。, id: KR6q0091_T_000-bkkpn74}
+  - {type: punctuation, offset: 440, content: 。, id: KR6q0091_T_000-bkkpn75}
+  - {type: punctuation, offset: 445, content: 。, id: KR6q0091_T_000-bkkpn76}
+  - {type: punctuation, offset: 449, content: 。, id: KR6q0091_T_000-bkkpn77}
+  - {type: line-break, offset: 450, content: '', id: KR6q0091_T_000-0397c06, ed: T, 'n': 0397c06}
+  - {type: substitution, offset: 451, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
+  - {type: punctuation, offset: 454, content: 。, id: KR6q0091_T_000-bkkpn78}
+  - {type: punctuation, offset: 458, content: 。, id: KR6q0091_T_000-bkkpn79}
+  - {type: variant, offset: 460, length: 17, content: 既不見心外別有境界。境界唯心。故自在也, 甲: ''}
+  - {type: punctuation, offset: 463, content: 。, id: KR6q0091_T_000-bkkpn80}
+  - {type: line-break, offset: 467, content: '', id: KR6q0091_T_000-0397c07, ed: T, 'n': 0397c07}
+  - {type: punctuation, offset: 472, content: 。, id: KR6q0091_T_000-bkkpn81}
+  - {type: punctuation, offset: 481, content: 。, id: KR6q0091_T_000-bkkpn82}
+  - {type: line-break, offset: 484, content: '', id: KR6q0091_T_000-0397c08, ed: T, 'n': 0397c08}
+  - {type: punctuation, offset: 489, content: 。, id: KR6q0091_T_000-bkkpn83}
+  - {type: variant, offset: 493, length: 1, content: 不, 甲: ''}
+  - {type: punctuation, offset: 495, content: 。, id: KR6q0091_T_000-bkkpn84}
+  - {type: line-break, offset: 501, content: '', id: KR6q0091_T_000-0397c09, ed: T, 'n': 0397c09}
+  - {type: punctuation, offset: 505, content: 。, id: KR6q0091_T_000-bkkpn85}
+  - {type: variant, offset: 511, length: 22, content: 從初發心即修無念。至此方得成就。成就故即入佛位也, 甲: ''}
+  - {type: punctuation, offset: 517, content: 。, id: KR6q0091_T_000-bkkpn86}
+  - {type: line-break, offset: 518, content: '', id: KR6q0091_T_000-0397c10, ed: T, 'n': 0397c10}
+  - {type: punctuation, offset: 528, content: 。, id: KR6q0091_T_000-bkkpn87}
+  - {type: punctuation, offset: 534, content: 。, id: KR6q0091_T_000-bkkpn88}
+  - {type: line-break, offset: 535, content: '', id: KR6q0091_T_000-0397c11, ed: T, 'n': 0397c11}
+  - {type: variant, offset: 537, length: 12, content: 上四類。皆有四色四空之異也, 甲: ''}
+  - {type: punctuation, offset: 538, content: 。, id: KR6q0091_T_000-bkkpn89}
+  - {type: punctuation, offset: 544, content: 。, id: KR6q0091_T_000-bkkpn90}
+  - {type: punctuation, offset: 548, content: 。, id: KR6q0091_T_000-bkkpn91}
+  - {type: line-break, offset: 552, content: '', id: KR6q0091_T_000-0397c12, ed: T, 'n': 0397c12}
+  - {type: punctuation, offset: 556, content: 。, id: KR6q0091_T_000-bkkpn92}
+  - {type: punctuation, offset: 562, content: 。, id: KR6q0091_T_000-bkkpn93}
+  - {type: punctuation, offset: 566, content: 。, id: KR6q0091_T_000-bkkpn94}
+  - {type: line-break, offset: 569, content: '', id: KR6q0091_T_000-0397c13, ed: T, 'n': 0397c13}
+  - {type: substitution, offset: 576, original: 迴, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3886}}
+  - {type: punctuation, offset: 577, content: 。, id: KR6q0091_T_000-bkkpn95}
+  - {type: line-break, offset: 586, content: '', id: KR6q0091_T_000-0397c14, ed: T, 'n': 0397c14}
+  - {type: punctuation, offset: 588, content: 。, id: KR6q0091_T_000-bkkpn96}
+  - {type: punctuation, offset: 602, content: 。, id: KR6q0091_T_000-bkkpn97}
+  - {type: line-break, offset: 603, content: '', id: KR6q0091_T_000-0397c15, ed: T, 'n': 0397c15}
+  - {type: variant, offset: 605, length: 1, content: 故, 甲: ''}
+  - {type: punctuation, offset: 606, content: 。, id: KR6q0091_T_000-bkkpn98}
+  - {type: punctuation, offset: 614, content: 。, id: KR6q0091_T_000-bkkpn99}
+  - {type: punctuation, offset: 619, content: 。, id: KR6q0091_T_000-bkkpn100}
+  - {type: line-break, offset: 620, content: '', id: KR6q0091_T_000-0397c16, ed: T, 'n': 0397c16}
+  - {type: punctuation, offset: 625, content: 。, id: KR6q0091_T_000-bkkpn101}
+  - {type: variant, offset: 629, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 631, content: 。, id: KR6q0091_T_000-bkkpn102}
+  - {type: substitution, offset: 632, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4348}}
+  - {type: line-break, offset: 637, content: '', id: KR6q0091_T_000-0397c17, ed: T, 'n': 0397c17}
+  - {type: punctuation, offset: 639, content: 。, id: KR6q0091_T_000-bkkpn103}
+  - {type: punctuation, offset: 650, content: 。, id: KR6q0091_T_000-bkkpn104}
+  - {type: line-break, offset: 654, content: '', id: KR6q0091_T_000-0397c18, ed: T, 'n': 0397c18}
+  - {type: punctuation, offset: 658, content: 。, id: KR6q0091_T_000-bkkpn105}
+  - {type: punctuation, offset: 662, content: 。, id: KR6q0091_T_000-bkkpn106}
+  - {type: variant, offset: 668, length: 2, content: 南岳, 甲: 南竺}
+  - {type: punctuation, offset: 669, content: 。, id: KR6q0091_T_000-bkkpn107}
+  - {type: line-break, offset: 671, content: '', id: KR6q0091_T_000-0397c19, ed: T, 'n': 0397c19}
+  - {type: punctuation, offset: 674, content: 。, id: KR6q0091_T_000-bkkpn108}
+  - {type: punctuation, offset: 680, content: 。, id: KR6q0091_T_000-bkkpn109}
+  - {type: substitution, offset: 683, original: 勁, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3912}}
+  - {type: punctuation, offset: 685, content: 。, id: KR6q0091_T_000-bkkpn110}
+  - {type: line-break, offset: 688, content: '', id: KR6q0091_T_000-0397c20, ed: T, 'n': 0397c20}
+  - {type: punctuation, offset: 690, content: 。, id: KR6q0091_T_000-bkkpn111}
+  - {type: punctuation, offset: 698, content: 。, id: KR6q0091_T_000-bkkpn112}
+  - {type: punctuation, offset: 705, content: 。, id: KR6q0091_T_000-bkkpn113}
+  - {type: line-break, offset: 705, content: '', id: KR6q0091_T_000-0397c21, ed: T, 'n': 0397c21}
+  - {type: variant, offset: 707, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 711, content: 。, id: KR6q0091_T_000-bkkpn114}
+  - {type: punctuation, offset: 717, content: 。, id: KR6q0091_T_000-bkkpn115}
+  - {type: line-break, offset: 722, content: '', id: KR6q0091_T_000-0397c22, ed: T, 'n': 0397c22}
+  - {type: punctuation, offset: 723, content: 。, id: KR6q0091_T_000-bkkpn116}
+  - {type: variant, offset: 724, length: 1, content: 迷, 甲: 逆}
+  - {type: punctuation, offset: 728, content: 。, id: KR6q0091_T_000-bkkpn117}
+  - {type: punctuation, offset: 736, content: 。, id: KR6q0091_T_000-bkkpn118}
+  - {type: line-break, offset: 739, content: '', id: KR6q0091_T_000-0397c23, ed: T, 'n': 0397c23}
+  - {type: punctuation, offset: 747, content: 。, id: KR6q0091_T_000-bkkpn119}
+  - {type: punctuation, offset: 754, content: 。, id: KR6q0091_T_000-bkkpn120}
+  - {type: line-break, offset: 756, content: '', id: KR6q0091_T_000-0397c24, ed: T, 'n': 0397c24}
+  - {type: punctuation, offset: 759, content: 。, id: KR6q0091_T_000-bkkpn121}
+  - {type: punctuation, offset: 764, content: 。, id: KR6q0091_T_000-bkkpn122}
+  - {type: line-break, offset: 773, content: '', id: KR6q0091_T_000-0397c25, ed: T, 'n': 0397c25}
+  - {type: punctuation, offset: 776, content: 。, id: KR6q0091_T_000-bkkpn123}
+  - {type: punctuation, offset: 780, content: 。, id: KR6q0091_T_000-bkkpn124}
+  - {type: variant, offset: 782, length: 34, content: 諸經論中。每以非字非却諸法。動即有三十五十箇非字也。不字無字亦爾。故云絕百非, 甲: ''}
+  - {type: variant, offset: 783, length: 12, content: 悲心翻瞋智心翻癡願心翻貪, 甲: 直心翻癡深心翻貪悲心翻嗔}
+  - {type: punctuation, offset: 786, content: 。, id: KR6q0091_T_000-bkkpn125}
+  - {type: line-break, offset: 790, content: '', id: KR6q0091_T_000-0397c26, ed: T, 'n': 0397c26}
+  - {type: punctuation, offset: 795, content: 。, id: KR6q0091_T_000-bkkpn126}
+  - {type: substitution, offset: 797, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
+  - {type: punctuation, offset: 801, content: 。, id: KR6q0091_T_000-bkkpn127}
+  - {type: punctuation, offset: 805, content: 。, id: KR6q0091_T_000-bkkpn128}
+  - {type: line-break, offset: 807, content: '', id: KR6q0091_T_000-0397c27, ed: T, 'n': 0397c27}
+  - {type: punctuation, offset: 813, content: 。, id: KR6q0091_T_000-bkkpn129}
+  - {type: punctuation, offset: 821, content: 。, id: KR6q0091_T_000-bkkpn130}
+  - {type: line-break, offset: 824, content: '', id: KR6q0091_T_000-0397c28, ed: T, 'n': 0397c28}
+  - {type: punctuation, offset: 836, content: 。, id: KR6q0091_T_000-bkkpn131}
+  - {type: punctuation, offset: 841, content: 。, id: KR6q0091_T_000-bkkpn132}
+  - {type: line-break, offset: 841, content: '', id: KR6q0091_T_000-0397c29, ed: T, 'n': 0397c29}
+  - {type: variant, offset: 844, length: 1, content: 故, 甲: ''}
+  - {type: page-break, offset: 859, content: '', id: KR6q0091_T_000-0398a, 'n': 0398a, ed: T, source_xml_id: T48.2015.0398a}
+  - {type: line-break, offset: 859, content: '', id: KR6q0091_T_000-0398a01, ed: T, 'n': 0398a01}
+  - {type: punctuation, offset: 868, content: 。, id: KR6q0091_T_000-bkkpn133}
+  - {type: xml-element, offset: 868, content: '', id: pT48p0397b2901_end, name: p, role: close, attrs: {'xml:id': pT48p0397b2901}}
+  - {type: line-break, offset: 868, content: '', id: KR6q0091_T_000-0398a02, ed: T, 'n': 0398a02}
+  - {type: line-break, offset: 868, content: '', id: KR6q0091_T_000-0398a03, ed: T, 'n': 0398a03}
+  - {type: line-break, offset: 868, content: '', id: KR6q0091_T_000-0398a04, ed: T, 'n': 0398a04}
+  - {type: line-break, offset: 874, content: '', id: KR6q0091_T_000-0398a05, ed: T, 'n': 0398a05}
+  - {type: line-break, offset: 874, content: '', id: KR6q0091_T_000-0398a06, ed: T, 'n': 0398a06}
+  - {type: xml-element, offset: 874, content: '', id: pT48p0398a0601, name: p, role: open, attrs: {'xml:id': pT48p0398a0601}}
+  - {type: punctuation, offset: 878, content: 。, id: KR6q0091_T_000-bkkpn134}
+  - {type: punctuation, offset: 886, content: 。, id: KR6q0091_T_000-bkkpn135}
+  - {type: variant, offset: 886, length: 2, content: 宿世, 甲: 宿習}
+  - {type: punctuation, offset: 889, content: 。, id: KR6q0091_T_000-bkkpn136}
+  - {type: line-break, offset: 891, content: '', id: KR6q0091_T_000-0398a07, ed: T, 'n': 0398a07}
+  - {type: punctuation, offset: 892, content: 。, id: KR6q0091_T_000-bkkpn137}
+  - {type: variant, offset: 896, length: 4, content: 無修之修, 甲: 修而無修}
+  - {type: punctuation, offset: 897, content: 。, id: KR6q0091_T_000-bkkpn138}
+  - {type: substitution, offset: 898, original: 甞, replacement: 嘗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0709}}
+  - {type: punctuation, offset: 905, content: 。, id: KR6q0091_T_000-bkkpn139}
+  - {type: line-break, offset: 908, content: '', id: KR6q0091_T_000-0398a08, ed: T, 'n': 0398a08}
+  - {type: punctuation, offset: 921, content: 。, id: KR6q0091_T_000-bkkpn140}
+  - {type: line-break, offset: 925, content: '', id: KR6q0091_T_000-0398a09, ed: T, 'n': 0398a09}
+  - {type: punctuation, offset: 929, content: 。, id: KR6q0091_T_000-bkkpn141}
+  - {type: punctuation, offset: 937, content: 。, id: KR6q0091_T_000-bkkpn142}
+  - {type: line-break, offset: 942, content: '', id: KR6q0091_T_000-0398a10, ed: T, 'n': 0398a10}
+  - {type: punctuation, offset: 945, content: 。, id: KR6q0091_T_000-bkkpn143}
+  - {type: substitution, offset: 953, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
+  - {type: punctuation, offset: 955, content: 。, id: KR6q0091_T_000-bkkpn144}
+  - {type: line-break, offset: 959, content: '', id: KR6q0091_T_000-0398a11, ed: T, 'n': 0398a11}
+  - {type: punctuation, offset: 964, content: 。, id: KR6q0091_T_000-bkkpn145}
+  - {type: punctuation, offset: 973, content: 。, id: KR6q0091_T_000-bkkpn146}
+  - {type: line-break, offset: 976, content: '', id: KR6q0091_T_000-0398a12, ed: T, 'n': 0398a12}
+  - {type: punctuation, offset: 981, content: 。, id: KR6q0091_T_000-bkkpn147}
+  - {type: variant, offset: 981, length: 1, content: 捨TW48n2015_p0399c12T51n2076_p0306c02, 大: 拾}
+  - {type: punctuation, offset: 992, content: 。, id: KR6q0091_T_000-bkkpn148}
+  - {type: line-break, offset: 993, content: '', id: KR6q0091_T_000-0398a13, ed: T, 'n': 0398a13}
+  - {type: variant, offset: 994, length: 1, content: 計, 甲: 繼}
+  - {type: variant, offset: 1000, length: 1, content: 心, 甲: 間}
+  - {type: punctuation, offset: 1005, content: 。, id: KR6q0091_T_000-bkkpn149}
+  - {type: variant, offset: 1005, length: 9, content: 悟息後即任遮表臨時, 甲: ''}
+  - {type: line-break, offset: 1010, content: '', id: KR6q0091_T_000-0398a14, ed: T, 'n': 0398a14}
+  - {type: punctuation, offset: 1013, content: 。, id: KR6q0091_T_000-bkkpn150}
+  - {type: variant, offset: 1013, length: 1, content: 却, 甲: ''}
+  - {type: punctuation, offset: 1021, content: 。, id: KR6q0091_T_000-bkkpn151}
+  - {type: line-break, offset: 1027, content: '', id: KR6q0091_T_000-0398a15, ed: T, 'n': 0398a15}
+  - {type: punctuation, offset: 1029, content: 。, id: KR6q0091_T_000-bkkpn152}
+  - {type: variant, offset: 1035, length: 1, content: 見, 甲: 現}
+  - {type: punctuation, offset: 1038, content: 。, id: KR6q0091_T_000-bkkpn153}
+  - {type: line-break, offset: 1044, content: '', id: KR6q0091_T_000-0398a16, ed: T, 'n': 0398a16}
+  - {type: punctuation, offset: 1046, content: 。, id: KR6q0091_T_000-bkkpn154}
+  - {type: punctuation, offset: 1054, content: 。, id: KR6q0091_T_000-bkkpn155}
+  - {type: variant, offset: 1060, length: 1, content: 且T48n2016_p0614b24, 大: 目}
+  - {type: line-break, offset: 1061, content: '', id: KR6q0091_T_000-0398a17, ed: T, 'n': 0398a17}
+  - {type: punctuation, offset: 1063, content: 。, id: KR6q0091_T_000-bkkpn156}
+  - {type: punctuation, offset: 1077, content: 。, id: KR6q0091_T_000-bkkpn157}
+  - {type: variant, offset: 1077, length: 23, content: 迷有十重　此是迷真逐妄從微細順次生起展轉至麁之相, 甲: ''}
+  - {type: line-break, offset: 1078, content: '', id: KR6q0091_T_000-0398a18, ed: T, 'n': 0398a18}
+  - {type: punctuation, offset: 1086, content: 。, id: KR6q0091_T_000-bkkpn158}
+  - {type: line-break, offset: 1095, content: '', id: KR6q0091_T_000-0398a19, ed: T, 'n': 0398a19}
+  - {type: punctuation, offset: 1096, content: 。, id: KR6q0091_T_000-bkkpn159}
+  - {type: punctuation, offset: 1100, content: 。, id: KR6q0091_T_000-bkkpn160}
+  - {type: line-break, offset: 1112, content: '', id: KR6q0091_T_000-0398a20, ed: T, 'n': 0398a20}
+  - {type: punctuation, offset: 1114, content: 。, id: KR6q0091_T_000-bkkpn161}
+  - {type: punctuation, offset: 1122, content: 。, id: KR6q0091_T_000-bkkpn162}
+  - {type: punctuation, offset: 1128, content: 。, id: KR6q0091_T_000-bkkpn163}
+  - {type: line-break, offset: 1129, content: '', id: KR6q0091_T_000-0398a21, ed: T, 'n': 0398a21}
+  - {type: punctuation, offset: 1132, content: 。, id: KR6q0091_T_000-bkkpn164}
+  - {type: punctuation, offset: 1146, content: 。, id: KR6q0091_T_000-bkkpn165}
+  - {type: line-break, offset: 1146, content: '', id: KR6q0091_T_000-0398a22, ed: T, 'n': 0398a22}
+  - {type: variant, offset: 1146, length: 1, content: 說, 甲: ''}
+  - {type: variant, offset: 1151, length: 1, content: 樂, 甲: ''}
+  - {type: punctuation, offset: 1153, content: 。, id: KR6q0091_T_000-bkkpn166}
+  - {type: line-break, offset: 1163, content: '', id: KR6q0091_T_000-0398a23, ed: T, 'n': 0398a23}
+  - {type: variant, offset: 1164, length: 1, content: 水, 甲: 氷}
+  - {type: punctuation, offset: 1174, content: 。, id: KR6q0091_T_000-bkkpn167}
+  - {type: line-break, offset: 1180, content: '', id: KR6q0091_T_000-0398a24, ed: T, 'n': 0398a24}
+  - {type: variant, offset: 1181, length: 3, content: 第一重, 甲: ''}
+  - {type: punctuation, offset: 1187, content: 。, id: KR6q0091_T_000-bkkpn168}
+  - {type: variant, offset: 1192, length: 3, content: 次三重, 甲: ''}
+  - {type: punctuation, offset: 1197, content: 。, id: KR6q0091_T_000-bkkpn169}
+  - {type: line-break, offset: 1197, content: '', id: KR6q0091_T_000-0398a25, ed: T, 'n': 0398a25}
+  - {type: variant, offset: 1199, length: 4, content: 我法二執, 甲: ''}
+  - {type: punctuation, offset: 1202, content: 。, id: KR6q0091_T_000-bkkpn170}
+  - {type: variant, offset: 1203, length: 2, content: 法體, 甲: ''}
+  - {type: variant, offset: 1206, length: 2, content: 義理, 甲: ''}
+  - {type: variant, offset: 1207, length: 4, content: 三毒造業, 甲: ''}
+  - {type: variant, offset: 1209, length: 12, content: 三賢十地三十七品十波羅蜜, 甲: ''}
+  - {type: variant, offset: 1213, length: 2, content: 受報, 甲: ''}
+  - {type: line-break, offset: 1214, content: '', id: KR6q0091_T_000-0398a26, ed: T, 'n': 0398a26}
+  - {type: punctuation, offset: 1215, content: 。, id: KR6q0091_T_000-bkkpn171}
+  - {type: variant, offset: 1222, length: 4, content: 佛之妙用, 甲: ''}
+  - {type: punctuation, offset: 1225, content: 。, id: KR6q0091_T_000-bkkpn172}
+  - {type: variant, offset: 1227, length: 2, content: 信法, 甲: ''}
+  - {type: variant, offset: 1227, length: 5, content: 前三重汗出, 甲: ''}
+  - {type: variant, offset: 1230, length: 2, content: 解義, 甲: ''}
+  - {type: line-break, offset: 1231, content: '', id: KR6q0091_T_000-0398a27, ed: T, 'n': 0398a27}
+  - {type: variant, offset: 1233, length: 4, content: 歷位修因, 甲: ''}
+  - {type: substitution, offset: 1233, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 1234, content: 。, id: KR6q0091_T_000-bkkpn173}
+  - {type: variant, offset: 1236, length: 5, content: 菩提心開發, 甲: ''}
+  - {type: variant, offset: 1238, length: 2, content: 證果, 甲: ''}
+  - {type: punctuation, offset: 1245, content: 。, id: KR6q0091_T_000-bkkpn174}
+  - {type: variant, offset: 1245, length: 4, content: 六波羅蜜, 甲: ''}
+  - {type: line-break, offset: 1248, content: '', id: KR6q0091_T_000-0398a28, ed: T, 'n': 0398a28}
+  - {type: punctuation, offset: 1249, content: 。, id: KR6q0091_T_000-bkkpn175}
+  - {type: variant, offset: 1253, length: 4, content: 從六至九, 甲: ''}
+  - {type: punctuation, offset: 1256, content: 。, id: KR6q0091_T_000-bkkpn176}
+  - {type: variant, offset: 1261, length: 2, content: 成佛, 甲: ''}
+  - {type: punctuation, offset: 1263, content: 。, id: KR6q0091_T_000-bkkpn177}
+  - {type: line-break, offset: 1265, content: '', id: KR6q0091_T_000-0398a29, ed: T, 'n': 0398a29}
+  - {type: variant, offset: 1268, length: 5, content: 貪名利榮我, 甲: ''}
+  - {type: variant, offset: 1274, length: 8, content: 嗔違情境恐侵損我, 甲: ''}
+  - {type: punctuation, offset: 1282, content: 。, id: KR6q0091_T_000-bkkpn178}
+  - {type: page-break, offset: 1282, content: '', id: KR6q0091_T_000-0398b, 'n': 0398b, ed: T, source_xml_id: T48.2015.0398b}
+  - {type: line-break, offset: 1282, content: '', id: KR6q0091_T_000-0398b01, ed: T, 'n': 0398b01}
+  - {type: variant, offset: 1283, length: 8, content: 觸向錯解非理計校, 甲: ''}
+  - {type: punctuation, offset: 1286, content: 。, id: KR6q0091_T_000-bkkpn179}
+  - {type: punctuation, offset: 1290, content: 。, id: KR6q0091_T_000-bkkpn180}
+  - {type: variant, offset: 1294, length: 1, content: 綸, 甲: 論}
+  - {type: punctuation, offset: 1299, content: 。, id: KR6q0091_T_000-bkkpn181}
+  - {type: line-break, offset: 1299, content: '', id: KR6q0091_T_000-0398b02, ed: T, 'n': 0398b02}
+  - {type: punctuation, offset: 1308, content: 。, id: KR6q0091_T_000-bkkpn182}
+  - {type: variant, offset: 1312, length: 6, content: 影隨形響應聲, 甲: ''}
+  - {type: punctuation, offset: 1314, content: 。, id: KR6q0091_T_000-bkkpn183}
+  - {type: line-break, offset: 1316, content: '', id: KR6q0091_T_000-0398b03, ed: T, 'n': 0398b03}
+  - {type: punctuation, offset: 1324, content: 。, id: KR6q0091_T_000-bkkpn184}
+  - {type: xml-element, offset: 1324, content: '', id: pT48p0398a0601_end, name: p, role: close, attrs: {'xml:id': pT48p0398a0601}}
+  - {type: line-break, offset: 1324, content: '', id: KR6q0091_T_000-0398b04, ed: T, 'n': 0398b04}
+  - {type: xml-element, offset: 1324, content: '', id: pT48p0398b0401, name: p, role: open, attrs: {'xml:id': pT48p0398b0401}}
+  - {type: variant, offset: 1326, length: 1, content: 萬, 甲: 為萬}
+  - {type: variant, offset: 1327, length: 1, content: 是, 甲: ''}
+  - {type: xml-element, offset: 1330, content: '', id: pT48p0398b0401_end, name: p, role: close, attrs: {'xml:id': pT48p0398b0401}}
+  - {type: line-break, offset: 1330, content: '', id: KR6q0091_T_000-0398b05, ed: T, 'n': 0398b05}
+  - {type: line-break, offset: 1330, content: '', id: KR6q0091_T_000-0398b06, ed: T, 'n': 0398b06}
+  - {type: line-break, offset: 1330, content: '', id: KR6q0091_T_000-0398b07, ed: T, 'n': 0398b07}
+  - {type: line-break, offset: 1338, content: '', id: KR6q0091_T_000-0398b08, ed: T, 'n': 0398b08}
+  - {type: line-break, offset: 1338, content: '', id: KR6q0091_T_000-0398b09, ed: T, 'n': 0398b09}
+  - {type: xml-element, offset: 1338, content: '', id: KR6q0091_T_000-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
+  - {type: variant, offset: 1338, length: 3, content: 所居處, 甲: ''}
+  - {type: variant, offset: 1342, length: 1, content: 是, 甲: ''}
+  - {type: xml-element, offset: 1346, content: '', id: KR6q0091_T_000-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
+  - {type: line-break, offset: 1346, content: '', id: KR6q0091_T_000-0398b10, ed: T, 'n': 0398b10}
+  - {type: xml-element, offset: 1346, content: '', id: pT48p0398b1001, name: p, role: open, attrs: {'xml:id': pT48p0398b1001}}
+  - {type: variant, offset: 1361, length: 1, content: 就, 甲: 誨}
+  - {type: punctuation, offset: 1362, content: 。, id: KR6q0091_T_000-bkkpn185}
+  - {type: line-break, offset: 1363, content: '', id: KR6q0091_T_000-0398b11, ed: T, 'n': 0398b11}
+  - {type: variant, offset: 1365, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 1367, content: 。, id: KR6q0091_T_000-bkkpn186}
+  - {type: punctuation, offset: 1371, content: 。, id: KR6q0091_T_000-bkkpn187}
+  - {type: punctuation, offset: 1380, content: 。, id: KR6q0091_T_000-bkkpn188}
+  - {type: line-break, offset: 1380, content: '', id: KR6q0091_T_000-0398b12, ed: T, 'n': 0398b12}
+  - {type: variant, offset: 1384, length: 1, content: 問, 甲: 間}
+  - {type: punctuation, offset: 1388, content: 。, id: KR6q0091_T_000-bkkpn189}
+  - {type: punctuation, offset: 1393, content: 。, id: KR6q0091_T_000-bkkpn190}
+  - {type: variant, offset: 1396, length: 1, content: 級, 甲: 汲}
+  - {type: line-break, offset: 1397, content: '', id: KR6q0091_T_000-0398b13, ed: T, 'n': 0398b13}
+  - {type: punctuation, offset: 1399, content: 。, id: KR6q0091_T_000-bkkpn191}
+  - {type: punctuation, offset: 1403, content: 。, id: KR6q0091_T_000-bkkpn192}
+  - {type: punctuation, offset: 1409, content: 。, id: KR6q0091_T_000-bkkpn193}
+  - {type: variant, offset: 1409, length: 14, content: 此上皆是前人天教中世界因果也, 甲: ''}
+  - {type: punctuation, offset: 1413, content: 。, id: KR6q0091_T_000-bkkpn194}
+  - {type: line-break, offset: 1414, content: '', id: KR6q0091_T_000-0398b14, ed: T, 'n': 0398b14}
+  - {type: variant, offset: 1415, length: 1, content: 濕, 甲: 水}
+  - {type: variant, offset: 1418, length: 1, content: 說, 甲: 經}
+  - {type: punctuation, offset: 1419, content: 。, id: KR6q0091_T_000-bkkpn195}
+  - {type: punctuation, offset: 1424, content: 。, id: KR6q0091_T_000-bkkpn196}
+  - {type: variant, offset: 1425, length: 1, content: 令, 甲: 合}
+  - {type: punctuation, offset: 1428, content: 。, id: KR6q0091_T_000-bkkpn197}
+  - {type: line-break, offset: 1430, content: '', id: KR6q0091_T_000-0398b15, ed: T, 'n': 0398b15}
+  - {type: punctuation, offset: 1434, content: 。, id: KR6q0091_T_000-bkkpn198}
+  - {type: variant, offset: 1435, length: 1, content: 亦, 甲: ''}
+  - {type: punctuation, offset: 1439, content: 。, id: KR6q0091_T_000-bkkpn199}
+  - {type: variant, offset: 1441, length: 1, content: 知, 甲: 心}
+  - {type: punctuation, offset: 1445, content: 。, id: KR6q0091_T_000-bkkpn200}
+  - {type: line-break, offset: 1446, content: '', id: KR6q0091_T_000-0398b16, ed: T, 'n': 0398b16}
+  - {type: variant, offset: 1446, length: 22, content: 即苦集二諦也。下破我執令修滅道二諦。明出世因果。故, 甲: ''}
+  - {type: punctuation, offset: 1451, content: 。, id: KR6q0091_T_000-bkkpn201}
+  - {type: punctuation, offset: 1457, content: 。, id: KR6q0091_T_000-bkkpn202}
+  - {type: punctuation, offset: 1463, content: 。, id: KR6q0091_T_000-bkkpn203}
+  - {type: line-break, offset: 1463, content: '', id: KR6q0091_T_000-0398b17, ed: T, 'n': 0398b17}
+  - {type: punctuation, offset: 1469, content: 。, id: KR6q0091_T_000-bkkpn204}
+  - {type: punctuation, offset: 1473, content: 。, id: KR6q0091_T_000-bkkpn205}
+  - {type: punctuation, offset: 1477, content: 。, id: KR6q0091_T_000-bkkpn206}
+  - {type: line-break, offset: 1480, content: '', id: KR6q0091_T_000-0398b18, ed: T, 'n': 0398b18}
+  - {type: punctuation, offset: 1481, content: 。, id: KR6q0091_T_000-bkkpn207}
+  - {type: punctuation, offset: 1490, content: 。, id: KR6q0091_T_000-bkkpn208}
+  - {type: line-break, offset: 1497, content: '', id: KR6q0091_T_000-0398b19, ed: T, 'n': 0398b19}
+  - {type: punctuation, offset: 1500, content: 。, id: KR6q0091_T_000-bkkpn209}
+  - {type: variant, offset: 1503, length: 6, content: 領納好惡之事, 甲: ''}
+  - {type: punctuation, offset: 1508, content: 。, id: KR6q0091_T_000-bkkpn210}
+  - {type: variant, offset: 1510, length: 2, content: 取像, 甲: ''}
+  - {type: variant, offset: 1511, length: 40, content: 達摩云。指一言以直示。後人意不解尋思。何者是一言。若云即心是佛是一言者。此是四言。何為名一也, 甲: ''}
+  - {type: variant, offset: 1513, length: 4, content: 造作一切, 甲: ''}
+  - {type: line-break, offset: 1514, content: '', id: KR6q0091_T_000-0398b20, ed: T, 'n': 0398b20}
+  - {type: punctuation, offset: 1515, content: 。, id: KR6q0091_T_000-bkkpn211}
+  - {type: variant, offset: 1518, length: 4, content: 一一了別, 甲: ''}
+  - {type: punctuation, offset: 1521, content: 。, id: KR6q0091_T_000-bkkpn212}
+  - {type: variant, offset: 1525, length: 8, content: 此四與色都名五蘊, 甲: ''}
+  - {type: punctuation, offset: 1530, content: 。, id: KR6q0091_T_000-bkkpn213}
+  - {type: line-break, offset: 1531, content: '', id: KR6q0091_T_000-0398b21, ed: T, 'n': 0398b21}
+  - {type: punctuation, offset: 1539, content: 。, id: KR6q0091_T_000-bkkpn214}
+  - {type: punctuation, offset: 1545, content: 。, id: KR6q0091_T_000-bkkpn215}
+  - {type: line-break, offset: 1548, content: '', id: KR6q0091_T_000-0398b22, ed: T, 'n': 0398b22}
+  - {type: punctuation, offset: 1549, content: 。, id: KR6q0091_T_000-bkkpn216}
+  - {type: punctuation, offset: 1555, content: 。, id: KR6q0091_T_000-bkkpn217}
+  - {type: punctuation, offset: 1559, content: 。, id: KR6q0091_T_000-bkkpn218}
+  - {type: line-break, offset: 1565, content: '', id: KR6q0091_T_000-0398b23, ed: T, 'n': 0398b23}
+  - {type: punctuation, offset: 1566, content: 。, id: KR6q0091_T_000-bkkpn219}
+  - {type: xml-element, offset: 1566, content: '', id: KR6q0091_T_000-bkkxmlele3, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1566, length: 78, content: 孟子曰。矢人豈不仁於函人哉。函人唯恐傷人。矢人唯恐不傷人。蓋所習之術然也。今學者但隨宗徒彼此相非耳。函字。唐韻。從金䤴者。鎧甲也。周禮。函人為甲。即造甲之人。古字多單為之。故孟子亦單作, 甲: ''}
+  - {type: punctuation, offset: 1569, content: 。, id: KR6q0091_T_000-bkkpn220}
+  - {type: variant, offset: 1570, length: 1, content: 其, 甲: 諸}
+  - {type: variant, offset: 1571, length: 1, content: 乘, 甲: 垂}
+  - {type: punctuation, offset: 1578, content: 。, id: KR6q0091_T_000-bkkpn221}
+  - {type: punctuation, offset: 1584, content: 。, id: KR6q0091_T_000-bkkpn222}
+  - {type: punctuation, offset: 1591, content: 。, id: KR6q0091_T_000-bkkpn223}
+  - {type: punctuation, offset: 1598, content: 。, id: KR6q0091_T_000-bkkpn224}
+  - {type: line-break, offset: 1605, content: '', id: KR6q0091_T_000-0398b24, ed: T, 'n': 0398b24}
+  - {type: punctuation, offset: 1610, content: 。, id: KR6q0091_T_000-bkkpn225}
+  - {type: punctuation, offset: 1612, content: 。, id: KR6q0091_T_000-bkkpn226}
+  - {type: punctuation, offset: 1614, content: 。, id: KR6q0091_T_000-bkkpn227}
+  - {type: punctuation, offset: 1618, content: 。, id: KR6q0091_T_000-bkkpn228}
+  - {type: punctuation, offset: 1621, content: 。, id: KR6q0091_T_000-bkkpn229}
+  - {type: punctuation, offset: 1623, content: 。, id: KR6q0091_T_000-bkkpn230}
+  - {type: punctuation, offset: 1627, content: 。, id: KR6q0091_T_000-bkkpn231}
+  - {type: variant, offset: 1628, length: 1, content: 諸, 甲: ''}
+  - {type: punctuation, offset: 1632, content: 。, id: KR6q0091_T_000-bkkpn232}
+  - {type: variant, offset: 1635, length: 12, content: 此與空宗相宗一諦。義無別也, 甲: ''}
+  - {type: variant, offset: 1637, length: 1, content: 今, 甲: 令其}
+  - {type: punctuation, offset: 1638, content: 。, id: KR6q0091_T_000-bkkpn233}
+  - {type: xml-element, offset: 1644, content: '', id: KR6q0091_T_000-bkkxmlele4, name: note, role: close, attrs: {place: inline}}
+  - {type: line-break, offset: 1645, content: '', id: KR6q0091_T_000-0398b25, ed: T, 'n': 0398b25}
+  - {type: punctuation, offset: 1651, content: 。, id: KR6q0091_T_000-bkkpn234}
+  - {type: punctuation, offset: 1659, content: 。, id: KR6q0091_T_000-bkkpn235}
+  - {type: line-break, offset: 1662, content: '', id: KR6q0091_T_000-0398b26, ed: T, 'n': 0398b26}
+  - {type: punctuation, offset: 1670, content: 。, id: KR6q0091_T_000-bkkpn236}
+  - {type: punctuation, offset: 1675, content: 。, id: KR6q0091_T_000-bkkpn237}
+  - {type: line-break, offset: 1679, content: '', id: KR6q0091_T_000-0398b27, ed: T, 'n': 0398b27}
+  - {type: variant, offset: 1680, length: 1, content: 集, 甲: 諦}
+  - {type: punctuation, offset: 1681, content: 。, id: KR6q0091_T_000-bkkpn238}
+  - {type: punctuation, offset: 1687, content: 。, id: KR6q0091_T_000-bkkpn239}
+  - {type: punctuation, offset: 1695, content: 。, id: KR6q0091_T_000-bkkpn240}
+  - {type: line-break, offset: 1696, content: '', id: KR6q0091_T_000-0398b28, ed: T, 'n': 0398b28}
+  - {type: variant, offset: 1701, length: 1, content: 也, 甲: 是也}
+  - {type: variant, offset: 1702, length: 1, content: 愛, 甲: 受}
+  - {type: variant, offset: 1703, length: 2, content: 道諦, 甲: 修道諦也}
+  - {type: xml-element, offset: 1704, content: '', id: KR6q0091_T_000-bkkxmlele5, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1704, length: 63, content: 仲尼刪詩書正禮樂。皆不得已而為之。故述而不作。乃聖人貴道不貴跡。意道吾久修當宗佛法。今忽和會諸宗。豈欲立跡哉。不得已也。丁當也。正當須和會之時也, 甲: ''}
+  - {type: punctuation, offset: 1712, content: 。, id: KR6q0091_T_000-bkkpn241}
+  - {type: variant, offset: 1713, length: 2, content: 垂禪, 甲: 󰑴垂}
+  - {type: punctuation, offset: 1719, content: 。, id: KR6q0091_T_000-bkkpn242}
+  - {type: punctuation, offset: 1724, content: 。, id: KR6q0091_T_000-bkkpn243}
+  - {type: line-break, offset: 1726, content: '', id: KR6q0091_T_000-0398b29, ed: T, 'n': 0398b29}
+  - {type: punctuation, offset: 1732, content: 。, id: KR6q0091_T_000-bkkpn244}
+  - {type: variant, offset: 1735, length: 2, content: 滅諦, 甲: ''}
+  - {type: variant, offset: 1738, length: 1, content: 合, 甲: 合經}
+  - {type: punctuation, offset: 1741, content: 。, id: KR6q0091_T_000-bkkpn245}
+  - {type: variant, offset: 1744, length: 1, content: 苦, 甲: 苦證滅諦也}
+  - {type: variant, offset: 1745, length: 44, content: 諸阿含等六百一十八卷經。婆沙俱舍等六百九十八卷論。皆唯說此小乘及前人天因果。部帙雖多理不出此也, 甲: 諸阿含等六百一十八卷經婆沙俱舍等六百九十八卷論皆唯說此小乘及前人天因果部帙雖多理不出此也}
+  - {type: punctuation, offset: 1747, content: 。, id: KR6q0091_T_000-bkkpn246}
+  - {type: punctuation, offset: 1752, content: 。, id: KR6q0091_T_000-bkkpn247}
+  - {type: punctuation, offset: 1756, content: 。, id: KR6q0091_T_000-bkkpn248}
+  - {type: punctuation, offset: 1759, content: 。, id: KR6q0091_T_000-bkkpn249}
+  - {type: variant, offset: 1766, length: 2, content: 妄情, 甲: ''}
+  - {type: xml-element, offset: 1767, content: '', id: KR6q0091_T_000-bkkxmlele6, name: note, role: close, attrs: {place: inline}}
+  - {type: page-break, offset: 1767, content: '', id: KR6q0091_T_000-0398c, 'n': 0398c, ed: T, source_xml_id: T48.2015.0398c}
+  - {type: line-break, offset: 1767, content: '', id: KR6q0091_T_000-0398c01, ed: T, 'n': 0398c01}
+  - {type: punctuation, offset: 1776, content: 。, id: KR6q0091_T_000-bkkpn250}
+  - {type: punctuation, offset: 1783, content: 。, id: KR6q0091_T_000-bkkpn251}
+  - {type: line-break, offset: 1784, content: '', id: KR6q0091_T_000-0398c02, ed: T, 'n': 0398c02}
+  - {type: substitution, offset: 1786, original: 釵, replacement: 叉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4120}}
+  - {type: punctuation, offset: 1791, content: 。, id: KR6q0091_T_000-bkkpn252}
+  - {type: variant, offset: 1794, length: 6, content: 各在下文別釋, 甲: ''}
+  - {type: variant, offset: 1795, length: 10, content: 說前所說境相。若起若滅, 甲: ''}
+  - {type: variant, offset: 1795, length: 7, content: 有命質礙骨肉等, 甲: 真實}
+  - {type: punctuation, offset: 1799, content: 。, id: KR6q0091_T_000-bkkpn253}
+  - {type: line-break, offset: 1801, content: '', id: KR6q0091_T_000-0398c03, ed: T, 'n': 0398c03}
+  - {type: xml-element, offset: 1807, content: '', id: KR6q0091_T_000-bkkxmlele7, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1807, length: 20, content: 荀子云。如振裘領。屈五指而頓之。順者不可勝數也, 甲: ''}
+  - {type: punctuation, offset: 1810, content: 。, id: KR6q0091_T_000-bkkpn254}
+  - {type: punctuation, offset: 1814, content: 。, id: KR6q0091_T_000-bkkpn255}
+  - {type: variant, offset: 1817, length: 2, content: 情識, 甲: 八識}
+  - {type: punctuation, offset: 1820, content: 。, id: KR6q0091_T_000-bkkpn256}
+  - {type: variant, offset: 1823, length: 7, content: 故云將識破境也, 甲: ''}
+  - {type: xml-element, offset: 1827, content: '', id: KR6q0091_T_000-bkkxmlele8, name: note, role: close, attrs: {place: inline}}
+  - {type: line-break, offset: 1830, content: '', id: KR6q0091_T_000-0398c04, ed: T, 'n': 0398c04}
+  - {type: variant, offset: 1830, length: 2, content: 像也, 甲: ''}
+  - {type: xml-element, offset: 1835, content: '', id: KR6q0091_T_000-bkkxmlele9, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1835, length: 45, content: 趨字平聲呼之。周易略例云。據會要以觀方來。則六合輻輳。未足多也。都序據圓教以印諸宗。雖百家亦無所不統也, 甲: ''}
+  - {type: punctuation, offset: 1841, content: 。, id: KR6q0091_T_000-bkkpn257}
+  - {type: punctuation, offset: 1846, content: 。, id: KR6q0091_T_000-bkkpn258}
+  - {type: punctuation, offset: 1853, content: 。, id: KR6q0091_T_000-bkkpn259}
+  - {type: punctuation, offset: 1858, content: 。, id: KR6q0091_T_000-bkkpn260}
+  - {type: punctuation, offset: 1862, content: 。, id: KR6q0091_T_000-bkkpn261}
+  - {type: line-break, offset: 1864, content: '', id: KR6q0091_T_000-0398c05, ed: T, 'n': 0398c05}
+  - {type: punctuation, offset: 1871, content: 。, id: KR6q0091_T_000-bkkpn262}
+  - {type: xml-element, offset: 1880, content: '', id: KR6q0091_T_000-bkkxmlele10, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 1888, content: 。, id: KR6q0091_T_000-bkkpn263}
+  - {type: line-break, offset: 1890, content: '', id: KR6q0091_T_000-0398c06, ed: T, 'n': 0398c06}
+  - {type: variant, offset: 1893, length: 1, content: 見, 甲: 見分}
+  - {type: punctuation, offset: 1897, content: 。, id: KR6q0091_T_000-bkkpn264}
+  - {type: punctuation, offset: 1902, content: 。, id: KR6q0091_T_000-bkkpn265}
+  - {type: punctuation, offset: 1907, content: 。, id: KR6q0091_T_000-bkkpn266}
+  - {type: line-break, offset: 1907, content: '', id: KR6q0091_T_000-0398c07, ed: T, 'n': 0398c07}
+  - {type: punctuation, offset: 1912, content: 。, id: KR6q0091_T_000-bkkpn267}
+  - {type: punctuation, offset: 1917, content: 。, id: KR6q0091_T_000-bkkpn268}
+  - {type: substitution, offset: 1920, original: 迴, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3886}}
+  - {type: punctuation, offset: 1922, content: 。, id: KR6q0091_T_000-bkkpn269}
+  - {type: line-break, offset: 1924, content: '', id: KR6q0091_T_000-0398c08, ed: T, 'n': 0398c08}
+  - {type: punctuation, offset: 1927, content: 。, id: KR6q0091_T_000-bkkpn270}
+  - {type: xml-element, offset: 1932, content: '', id: KR6q0091_T_000-bkkxmlele11, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1932, length: 14, content: 此下歎敘述顯。明而丁寧。欲人悟也, 甲: ''}
+  - {type: punctuation, offset: 1938, content: 。, id: KR6q0091_T_000-bkkpn271}
+  - {type: punctuation, offset: 1942, content: 。, id: KR6q0091_T_000-bkkpn272}
+  - {type: xml-element, offset: 1946, content: '', id: KR6q0091_T_000-bkkxmlele12, name: note, role: close, attrs: {place: inline}}
+  - {type: variant, offset: 1948, length: 9, content: 病重心昏見異色人物, 甲: ''}
+  - {type: line-break, offset: 1949, content: '', id: KR6q0091_T_000-0398c09, ed: T, 'n': 0398c09}
+  - {type: xml-element, offset: 1953, content: '', id: KR6q0091_T_000-bkkxmlele13, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 1953, length: 50, content: 毛詩云。匪面命之言提其耳。當時疾彼人不修德荒亂。言我不對面向汝說。又提耳起耳。就耳邊告汝。汝終不改也。意說丁寧之甚, 甲: ''}
+  - {type: punctuation, offset: 1956, content: 。, id: KR6q0091_T_000-bkkpn273}
+  - {type: variant, offset: 1958, length: 6, content: 夢相所見可知, 甲: ''}
+  - {type: punctuation, offset: 1964, content: 。, id: KR6q0091_T_000-bkkpn274}
+  - {type: punctuation, offset: 1974, content: 。, id: KR6q0091_T_000-bkkpn275}
+  - {type: punctuation, offset: 1982, content: 。, id: KR6q0091_T_000-bkkpn276}
+  - {type: line-break, offset: 1985, content: '', id: KR6q0091_T_000-0398c10, ed: T, 'n': 0398c10}
+  - {type: punctuation, offset: 1987, content: 。, id: KR6q0091_T_000-bkkpn277}
+  - {type: punctuation, offset: 1992, content: 。, id: KR6q0091_T_000-bkkpn278}
+  - {type: punctuation, offset: 1997, content: 。, id: KR6q0091_T_000-bkkpn279}
+  - {type: xml-element, offset: 2003, content: '', id: KR6q0091_T_000-bkkxmlele14, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 2008, content: '', id: KR6q0091_T_000-bkkxmlele15, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2008, length: 46, content: 論語云。知其說者之於天下也。其如視諸斯乎指其掌。言夫子語了指自手掌示弟子。言見此事分明。如掌中之物易了, 甲: ''}
+  - {type: punctuation, offset: 2011, content: 。, id: KR6q0091_T_000-bkkpn280}
+  - {type: variant, offset: 2012, length: 2, content: 上鬼, 甲: ''}
+  - {type: variant, offset: 2016, length: 2, content: 只麼, 甲: ''}
+  - {type: line-break, offset: 2019, content: '', id: KR6q0091_T_000-0398c11, ed: T, 'n': 0398c11}
+  - {type: variant, offset: 2019, length: 1, content: 諍, 甲: 起諍}
+  - {type: punctuation, offset: 2020, content: 。, id: KR6q0091_T_000-bkkpn281}
+  - {type: variant, offset: 2020, length: 1, content: 得, 甲: ''}
+  - {type: variant, offset: 2023, length: 6, content: 倒地。頭破額裂, 甲: ''}
+  - {type: punctuation, offset: 2029, content: 。, id: KR6q0091_T_000-bkkpn282}
+  - {type: punctuation, offset: 2041, content: 。, id: KR6q0091_T_000-bkkpn283}
+  - {type: punctuation, offset: 2047, content: 。, id: KR6q0091_T_000-bkkpn284}
+  - {type: xml-element, offset: 2054, content: '', id: KR6q0091_T_000-bkkxmlele16, name: note, role: close, attrs: {place: inline}}
+  - {type: line-break, offset: 2057, content: '', id: KR6q0091_T_000-0398c12, ed: T, 'n': 0398c12}
+  - {type: punctuation, offset: 2059, content: 。, id: KR6q0091_T_000-bkkpn285}
+  - {type: xml-element, offset: 2064, content: '', id: KR6q0091_T_000-bkkxmlele17, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2064, length: 12, content: 此下歎慈悲憂念。如養赤子也, 甲: ''}
+  - {type: punctuation, offset: 2071, content: 。, id: KR6q0091_T_000-bkkpn286}
+  - {type: variant, offset: 2072, length: 2, content: 達摩, 甲: 達磨}
+  - {type: xml-element, offset: 2076, content: '', id: KR6q0091_T_000-bkkxmlele18, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2076, content: 。, id: KR6q0091_T_000-bkkpn287}
+  - {type: punctuation, offset: 2080, content: 。, id: KR6q0091_T_000-bkkpn288}
+  - {type: line-break, offset: 2080, content: '', id: KR6q0091_T_000-0398c13, ed: T, 'n': 0398c13}
+  - {type: xml-element, offset: 2087, content: '', id: KR6q0091_T_000-bkkxmlele19, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2087, length: 12, content: 無少善根而作闡提。是夭傷也, 甲: ''}
+  - {type: punctuation, offset: 2095, content: 。, id: KR6q0091_T_000-bkkpn289}
+  - {type: xml-element, offset: 2099, content: '', id: KR6q0091_T_000-bkkxmlele20, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2099, content: 。, id: KR6q0091_T_000-bkkpn290}
+  - {type: variant, offset: 2099, length: 8, content: 如此者十中有九也, 甲: ''}
+  - {type: xml-element, offset: 2103, content: '', id: KR6q0091_T_000-bkkxmlele21, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2103, length: 30, content: 毛詩云。腹我顧我。言慈母念幼子。腹中抱我。暫起去又回頭顧我念惜之深也, 甲: ''}
+  - {type: line-break, offset: 2105, content: '', id: KR6q0091_T_000-0398c14, ed: T, 'n': 0398c14}
+  - {type: punctuation, offset: 2106, content: 。, id: KR6q0091_T_000-bkkpn291}
+  - {type: punctuation, offset: 2110, content: 。, id: KR6q0091_T_000-bkkpn292}
+  - {type: punctuation, offset: 2116, content: 。, id: KR6q0091_T_000-bkkpn293}
+  - {type: punctuation, offset: 2120, content: 。, id: KR6q0091_T_000-bkkpn294}
+  - {type: xml-element, offset: 2133, content: '', id: KR6q0091_T_000-bkkxmlele22, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2133, content: 。, id: KR6q0091_T_000-bkkpn295}
+  - {type: line-break, offset: 2139, content: '', id: KR6q0091_T_000-0398c15, ed: T, 'n': 0398c15}
+  - {type: xml-element, offset: 2140, content: '', id: KR6q0091_T_000-bkkxmlele23, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2140, length: 4, content: 欲是水火, 甲: ''}
+  - {type: variant, offset: 2141, length: 1, content: 研, 甲: 斫}
+  - {type: xml-element, offset: 2144, content: '', id: KR6q0091_T_000-bkkxmlele24, name: note, role: close, attrs: {place: inline}}
+  - {type: variant, offset: 2145, length: 1, content: 扶, 甲: 符}
+  - {type: xml-element, offset: 2155, content: '', id: KR6q0091_T_000-bkkxmlele25, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2155, length: 16, content: 既有善根。又離五欲。復恐不入於大乘也, 甲: ''}
+  - {type: punctuation, offset: 2159, content: 。, id: KR6q0091_T_000-bkkpn296}
+  - {type: punctuation, offset: 2163, content: 。, id: KR6q0091_T_000-bkkpn297}
+  - {type: line-break, offset: 2163, content: '', id: KR6q0091_T_000-0398c16, ed: T, 'n': 0398c16}
+  - {type: variant, offset: 2166, length: 6, content: 荷澤江西秀能, 甲: 能秀荷洪}
+  - {type: xml-element, offset: 2171, content: '', id: KR6q0091_T_000-bkkxmlele26, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2175, content: 。, id: KR6q0091_T_000-bkkpn298}
+  - {type: punctuation, offset: 2182, content: 。, id: KR6q0091_T_000-bkkpn299}
+  - {type: line-break, offset: 2185, content: '', id: KR6q0091_T_000-0398c17, ed: T, 'n': 0398c17}
+  - {type: variant, offset: 2186, length: 1, content: 破, 甲: 碩}
+  - {type: punctuation, offset: 2191, content: 。, id: KR6q0091_T_000-bkkpn300}
+  - {type: xml-element, offset: 2200, content: '', id: KR6q0091_T_000-bkkxmlele27, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2200, length: 36, content: 此下歎悲智與佛同也。佛日雖盛。得吾師然後回光曲照。佛慈悲雖普。得吾師然後弘益彌多, 甲: ''}
+  - {type: line-break, offset: 2204, content: '', id: KR6q0091_T_000-0398c18, ed: T, 'n': 0398c18}
+  - {type: punctuation, offset: 2209, content: 。, id: KR6q0091_T_000-bkkpn301}
+  - {type: punctuation, offset: 2213, content: 。, id: KR6q0091_T_000-bkkpn302}
+  - {type: punctuation, offset: 2222, content: 。, id: KR6q0091_T_000-bkkpn303}
+  - {type: punctuation, offset: 2227, content: 。, id: KR6q0091_T_000-bkkpn304}
+  - {type: variant, offset: 2234, length: 2, content: 前敘, 甲: ''}
+  - {type: xml-element, offset: 2236, content: '', id: KR6q0091_T_000-bkkxmlele28, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2240, content: 。, id: KR6q0091_T_000-bkkpn305}
+  - {type: line-break, offset: 2240, content: '', id: KR6q0091_T_000-0398c19, ed: T, 'n': 0398c19}
+  - {type: punctuation, offset: 2248, content: 。, id: KR6q0091_T_000-bkkpn306}
+  - {type: punctuation, offset: 2252, content: 。, id: KR6q0091_T_000-bkkpn307}
+  - {type: line-break, offset: 2257, content: '', id: KR6q0091_T_000-0398c20, ed: T, 'n': 0398c20}
+  - {type: punctuation, offset: 2260, content: 。, id: KR6q0091_T_000-bkkpn308}
+  - {type: punctuation, offset: 2264, content: 。, id: KR6q0091_T_000-bkkpn309}
+  - {type: punctuation, offset: 2272, content: 。, id: KR6q0091_T_000-bkkpn310}
+  - {type: line-break, offset: 2274, content: '', id: KR6q0091_T_000-0398c21, ed: T, 'n': 0398c21}
+  - {type: variant, offset: 2274, length: 2, content: 說時, 甲: 說法}
+  - {type: punctuation, offset: 2279, content: 。, id: KR6q0091_T_000-bkkpn311}
+  - {type: punctuation, offset: 2283, content: 。, id: KR6q0091_T_000-bkkpn312}
+  - {type: punctuation, offset: 2287, content: 。, id: KR6q0091_T_000-bkkpn313}
+  - {type: variant, offset: 2289, length: 1, content: 網, 甲: 綱}
+  - {type: line-break, offset: 2291, content: '', id: KR6q0091_T_000-0398c22, ed: T, 'n': 0398c22}
+  - {type: variant, offset: 2292, length: 1, content: 名, 甲: 名為}
+  - {type: variant, offset: 2296, length: 15, content: 華嚴云。張大教網。漉人天魚。置涅槃岸, 甲: ''}
+  - {type: xml-element, offset: 2298, content: '', id: KR6q0091_T_000-bkkxmlele29, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2298, length: 16, content: 自世尊演教至今日。會而通之。能事方畢, 甲: ''}
+  - {type: variant, offset: 2300, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 2306, content: 。, id: KR6q0091_T_000-bkkpn314}
+  - {type: punctuation, offset: 2310, content: 。, id: KR6q0091_T_000-bkkpn315}
+  - {type: xml-element, offset: 2314, content: '', id: KR6q0091_T_000-bkkxmlele30, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2314, content: 。, id: KR6q0091_T_000-bkkpn316}
+  - {type: punctuation, offset: 2316, content: 。, id: KR6q0091_T_000-bkkpn317}
+  - {type: line-break, offset: 2317, content: '', id: KR6q0091_T_000-0398c23, ed: T, 'n': 0398c23}
+  - {type: variant, offset: 2318, length: 1, content: 覺, 甲: ''}
+  - {type: punctuation, offset: 2326, content: 。, id: KR6q0091_T_000-bkkpn318}
+  - {type: variant, offset: 2328, length: 1, content: 旦, 甲: 且}
+  - {type: variant, offset: 2333, length: 2, content: 上皆, 甲: ''}
+  - {type: line-break, offset: 2334, content: '', id: KR6q0091_T_000-0398c24, ed: T, 'n': 0398c24}
+  - {type: punctuation, offset: 2335, content: 。, id: KR6q0091_T_000-bkkpn319}
+  - {type: punctuation, offset: 2341, content: 。, id: KR6q0091_T_000-bkkpn320}
+  - {type: line-break, offset: 2350, content: '', id: KR6q0091_T_000-0398c25, ed: T, 'n': 0398c25}
+  - {type: punctuation, offset: 2351, content: 。, id: KR6q0091_T_000-bkkpn321}
+  - {type: punctuation, offset: 2353, content: 。, id: KR6q0091_T_000-bkkpn322}
+  - {type: variant, offset: 2358, length: 1, content: 見, 甲: 現}
+  - {type: variant, offset: 2358, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 2361, content: 。, id: KR6q0091_T_000-bkkpn323}
+  - {type: line-break, offset: 2366, content: '', id: KR6q0091_T_000-0398c26, ed: T, 'n': 0398c26}
+  - {type: punctuation, offset: 2367, content: 。, id: KR6q0091_T_000-bkkpn324}
+  - {type: punctuation, offset: 2372, content: 。, id: KR6q0091_T_000-bkkpn325}
+  - {type: punctuation, offset: 2376, content: 。, id: KR6q0091_T_000-bkkpn326}
+  - {type: punctuation, offset: 2381, content: 。, id: KR6q0091_T_000-bkkpn327}
+  - {type: line-break, offset: 2383, content: '', id: KR6q0091_T_000-0398c27, ed: T, 'n': 0398c27}
+  - {type: punctuation, offset: 2389, content: 。, id: KR6q0091_T_000-bkkpn328}
+  - {type: punctuation, offset: 2394, content: 。, id: KR6q0091_T_000-bkkpn329}
+  - {type: punctuation, offset: 2398, content: 。, id: KR6q0091_T_000-bkkpn330}
+  - {type: page-break, offset: 2399, content: '', id: KR6q0091_T_000-0399a, 'n': 0399a, ed: T, source_xml_id: T48.2015.0399a}
+  - {type: line-break, offset: 2399, content: '', id: KR6q0091_T_000-0399a01, ed: T, 'n': 0399a01}
+  - {type: variant, offset: 2405, length: 1, content: 翳, 甲: 醫}
+  - {type: punctuation, offset: 2406, content: 。, id: KR6q0091_T_000-bkkpn331}
+  - {type: variant, offset: 2406, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 2410, content: 。, id: KR6q0091_T_000-bkkpn332}
+  - {type: variant, offset: 2410, length: 1, content: 為, 甲: 謂}
+  - {type: punctuation, offset: 2414, content: 。, id: KR6q0091_T_000-bkkpn333}
+  - {type: line-break, offset: 2415, content: '', id: KR6q0091_T_000-0399a02, ed: T, 'n': 0399a02}
+  - {type: variant, offset: 2420, length: 1, content: 礭, 甲: 確}
+  - {type: punctuation, offset: 2422, content: 。, id: KR6q0091_T_000-bkkpn334}
+  - {type: variant, offset: 2422, length: 1, content: 礭, 甲: 確}
+  - {type: punctuation, offset: 2426, content: 。, id: KR6q0091_T_000-bkkpn335}
+  - {type: variant, offset: 2426, length: 1, content: 礭, 甲: 確}
+  - {type: variant, offset: 2431, length: 1, content: 得, 甲: 不}
+  - {type: line-break, offset: 2432, content: '', id: KR6q0091_T_000-0399a03, ed: T, 'n': 0399a03}
+  - {type: punctuation, offset: 2440, content: 。, id: KR6q0091_T_000-bkkpn336}
+  - {type: line-break, offset: 2449, content: '', id: KR6q0091_T_000-0399a04, ed: T, 'n': 0399a04}
+  - {type: xml-element, offset: 2453, content: '', id: KR6q0091_T_000-bkkxmlele31, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2453, length: 19, content: 涅槃圓教和會諸法。唯簡別魔說及外道邪宗耳, 甲: ''}
+  - {type: punctuation, offset: 2461, content: 。, id: KR6q0091_T_000-bkkpn337}
+  - {type: variant, offset: 2471, length: 1, content: 斥, 甲: 斤}
+  - {type: xml-element, offset: 2472, content: '', id: KR6q0091_T_000-bkkxmlele32, name: note, role: close, attrs: {place: inline}}
+  - {type: variant, offset: 2476, length: 1, content: 交, 甲: 文}
+  - {type: line-break, offset: 2477, content: '', id: KR6q0091_T_000-0399a05, ed: T, 'n': 0399a05}
+  - {type: variant, offset: 2477, length: 1, content: 礭, 甲: 確}
+  - {type: punctuation, offset: 2483, content: 。, id: KR6q0091_T_000-bkkpn338}
+  - {type: variant, offset: 2485, length: 3, content: 此注通, 甲: ''}
+  - {type: punctuation, offset: 2489, content: 。, id: KR6q0091_T_000-bkkpn339}
+  - {type: variant, offset: 2490, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 2491, length: 1, content: 礭, 甲: 確}
+  - {type: punctuation, offset: 2494, content: 。, id: KR6q0091_T_000-bkkpn340}
+  - {type: line-break, offset: 2494, content: '', id: KR6q0091_T_000-0399a06, ed: T, 'n': 0399a06}
+  - {type: punctuation, offset: 2499, content: 。, id: KR6q0091_T_000-bkkpn341}
+  - {type: punctuation, offset: 2505, content: 。, id: KR6q0091_T_000-bkkpn342}
+  - {type: punctuation, offset: 2511, content: 。, id: KR6q0091_T_000-bkkpn343}
+  - {type: line-break, offset: 2511, content: '', id: KR6q0091_T_000-0399a07, ed: T, 'n': 0399a07}
+  - {type: xml-element, offset: 2511, content: '', id: KR6q0091_T_000-bkkxmlele33, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2511, length: 21, content: 都序。以佛語印諸宗以本法照偏說。故丁寧勸其深信, 甲: ''}
+  - {type: punctuation, offset: 2513, content: 。, id: KR6q0091_T_000-bkkpn344}
+  - {type: variant, offset: 2518, length: 2, content: 達摩, 甲: 達磨}
+  - {type: punctuation, offset: 2525, content: 。, id: KR6q0091_T_000-bkkpn345}
+  - {type: xml-element, offset: 2532, content: '', id: KR6q0091_T_000-bkkxmlele34, name: note, role: close, attrs: {place: inline}}
+  - {type: variant, offset: 2535, length: 1, content: 氷, 甲: 水}
+  - {type: variant, offset: 2535, length: 8, content: 起信論中一一配合, 甲: ''}
+  - {type: line-break, offset: 2540, content: '', id: KR6q0091_T_000-0399a08, ed: T, 'n': 0399a08}
+  - {type: variant, offset: 2540, length: 1, content: 俱, 甲: 但}
+  - {type: xml-element, offset: 2545, content: '', id: KR6q0091_T_000-bkkxmlele35, name: note, role: open, attrs: {place: inline}}
+  - {type: variant, offset: 2545, length: 36, content: 哀哀父母生我劬勞。吾師之德。過於是矣。後之人觀其法而不生悲感。木石無異。且須保重也, 甲: ''}
+  - {type: variant, offset: 2551, length: 1, content: 以, 甲: ''}
+  - {type: punctuation, offset: 2553, content: 。, id: KR6q0091_T_000-bkkpn346}
+  - {type: punctuation, offset: 2557, content: 。, id: KR6q0091_T_000-bkkpn347}
+  - {type: punctuation, offset: 2561, content: 。, id: KR6q0091_T_000-bkkpn348}
+  - {type: punctuation, offset: 2572, content: 。, id: KR6q0091_T_000-bkkpn349}
+  - {type: line-break, offset: 2573, content: '', id: KR6q0091_T_000-0399a09, ed: T, 'n': 0399a09}
+  - {type: punctuation, offset: 2576, content: 。, id: KR6q0091_T_000-bkkpn350}
+  - {type: xml-element, offset: 2581, content: '', id: KR6q0091_T_000-bkkxmlele36, name: note, role: close, attrs: {place: inline}}
+  - {type: punctuation, offset: 2581, content: 。, id: KR6q0091_T_000-bkkpn351}
+  - {type: xml-element, offset: 2581, content: '', id: pT48p0398b1001_end, name: p, role: close, attrs: {'xml:id': pT48p0398b1001}}
+  - {type: line-break, offset: 2581, content: '', id: KR6q0091_T_000-0399a10, ed: T, 'n': 0399a10}
+  - {type: line-break, offset: 2581, content: '', id: KR6q0091_T_000-0399a11, ed: T, 'n': 0399a11}
+  - {type: line-break, offset: 2581, content: '', id: KR6q0091_T_000-0399a12, ed: T, 'n': 0399a12}
+  - {type: variant, offset: 2608, length: 1, content: 氷, 甲: 水}
+  - {type: variant, offset: 2618, length: 1, content: 說, 甲: 此教說}
+  - {type: variant, offset: 2700, length: 16, content: 唯佛所說即異而同。故約佛經會三為一, 甲: ''}
+  - {type: variant, offset: 2702, length: 1, content: 證, 甲: 諸}
+  - {type: variant, offset: 2721, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 2753, length: 6, content: 始者迦葉阿難, 甲: ''}
+  - {type: variant, offset: 2759, length: 1, content: 色, 甲: 色受想行識}
+  - {type: variant, offset: 2771, length: 1, content: 無, 甲: ''}
+  - {type: variant, offset: 2775, length: 20, content: 有云。西國已有二十八祖者。下祖傳序中。即具分析, 甲: ''}
+  - {type: variant, offset: 2776, length: 1, content: 無, 甲: ''}
+  - {type: variant, offset: 2799, length: 15, content: 緬思何幸得為釋迦三十八代嫡孫也, 甲: ''}
+  - {type: variant, offset: 2815, length: 1, content: 猶, 甲: ''}
+  - {type: variant, offset: 2819, length: 2, content: 片片, 甲: ''}
+  - {type: variant, offset: 2823, length: 2, content: 一時, 甲: ''}
+  - {type: variant, offset: 2823, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 2827, length: 15, content: 亦如遠詣都城。步步漸行。一日頓到也, 甲: ''}
+  - {type: variant, offset: 2837, length: 31, content: 智度論百卷。亦說此理。但論主通達不執。故該收大小乘法相㳷同後一真性宗X58n1006_p0435b19, 大: 智度論百卷。亦說此理。但論主通達不執。故該收大小乘法相𭱓同後一真性宗, 北藏-CB: 智度論百卷。亦說此理。但論主通達不執。故詠收大小乘法相潛同後一真性宗P195n1641_p0199b09, 甲: ''}
+  - {type: variant, offset: 2855, length: 4, content: 者箭箭直, 甲: ''}
+  - {type: variant, offset: 2860, length: 12, content: 意在中的。漸者日久方始漸親, 甲: ''}
+  - {type: variant, offset: 2861, length: 10, content: 唯寫文剋的者十餘卷也, 甲: ''}
+  - {type: variant, offset: 2908, length: 14, content: 故有人云。欲窮千里目。更上一層樓, 甲: ''}
+  - {type: variant, offset: 2909, length: 31, content: 淨名云。貪著禪味是菩薩縛。以方便生是菩薩解。又瑜伽說悲增智增。互相解縛, 甲: ''}
+  - {type: variant, offset: 2914, length: 1, content: 即, 甲: ''}
+  - {type: variant, offset: 2948, length: 1, content: 說, 甲: ''}
+  - {type: variant, offset: 2960, length: 1, content: 說, 甲: ''}
+  - {type: variant, offset: 2961, length: 3, content: 如度量, 甲: 度量如}
+  - {type: variant, offset: 2963, length: 1, content: 𮘗, 甲: 捧}
+  - {type: variant, offset: 2964, length: 1, content: 生, 甲: 頓生}
+  - {type: variant, offset: 2965, length: 11, content: 即頓具四肢六根。長即漸成, 甲: ''}
+  - {type: variant, offset: 2972, length: 1, content: 一, 甲: 二}
+  - {type: variant, offset: 2978, length: 2, content: 功業, 甲: 漸長}
+  - {type: variant, offset: 3004, length: 1, content: 泛, 甲: 汎}
+  - {type: variant, offset: 3011, length: 44, content: 良以非真流之行無以稱真。何有修真之行不從真起。故彼經說。若未聞說此法。多劫修六度行。畢竟不能證真也, 甲: ''}
+  - {type: variant, offset: 3073, length: 8, content: 根勝故悟欲勝故修, 甲: ''}
+  - {type: variant, offset: 3095, length: 1, content: 際, 甲: 除}
+  - {type: variant, offset: 3108, length: 1, content: 修, 甲: 成}
+  - {type: variant, offset: 3140, length: 1, content: 末, 甲: 末代}
+  - {type: variant, offset: 3140, length: 6, content: 便具河沙功德, 甲: ''}
+  - {type: variant, offset: 3173, length: 32, content: 金剛三昧經云。空心不動具六波羅蜜。法華亦說。父母所生眼耳徹見三千界等也, 甲: ''}
+  - {type: variant, offset: 3208, length: 2, content: 敘前, 甲: 前敘}
+  - {type: variant, offset: 3272, length: 1, content: 相, 甲: ''}
+  - {type: variant, offset: 3327, length: 8, content: 義與漸修頓悟相類, 甲: ''}
+  - {type: variant, offset: 3366, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 3384, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 3427, length: 6, content: 四肢六根即具, 甲: ''}
+  - {type: variant, offset: 3431, length: 1, content: 問, 甲: 聞}
+  - {type: variant, offset: 3437, length: 10, content: 肌膚人物業藝皆漸成也, 甲: ''}
+  - {type: variant, offset: 3443, length: 1, content: 心, 甲: 破}
+  - {type: variant, offset: 3463, length: 45, content: 如高貴子孫。於小時亂沒落為奴。生來自不知貴時清父母訪得當日全身是貴人。而行跡去就不可頓改。故須漸學, 甲: ''}
+  - {type: variant, offset: 3493, length: 1, content: 申, 甲: 甲}
+  - {type: variant, offset: 3497, length: 1, content: 已, 甲: 乙}
+  - {type: variant, offset: 3517, length: 25, content: 下隨相當文義一一脚注。指之答此諸難。欲見答處。須檢注文也, 甲: ''}
+  - {type: variant, offset: 3529, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 3564, length: 4, content: 下引佛說, 甲: ''}
+  - {type: variant, offset: 3589, length: 8, content: 達摩所傳是此心也, 甲: ''}
+  - {type: variant, offset: 3615, length: 1, content: 慜, 甲: 愍}
+  - {type: variant, offset: 3735, length: 1, content: 功, 甲: ''}
+  - {type: variant, offset: 3737, length: 3, content: 恒沙妙, 甲: ''}
+  - {type: variant, offset: 3739, length: 16, content: 華嚴云。如是如是思惟。如是如是顯現也, 甲: ''}
+  - {type: variant, offset: 3824, length: 1, content: 力, 甲: ''}
+  - {type: variant, offset: 3832, length: 1, content: 力, 甲: ''}
+  - {type: variant, offset: 3886, length: 4, content: 云云乃至, 甲: ''}
+  - {type: variant, offset: 3903, length: 55, content: 華嚴妙嚴品云。佛在摩竭提國菩提場中始成正覺。其地堅固金剛所成。其菩提樹高廣嚴顯。出現品云。如來成正覺時。普見眾生等。一一如文, 甲: ''}
+  - {type: variant, offset: 3927, length: 3, content: 微塵中, 甲: 在一塵}
+  - {type: variant, offset: 3984, length: 6, content: 如來藏經文也, 甲: ''}
+  - {type: variant, offset: 4040, length: 38, content: 華嚴出現品文也。唯改當字為欲字。令順語勢也。法華亦云。我本立誓願。欲令一切眾。如我等無異, 甲: ''}
+  - {type: variant, offset: 4098, length: 1, content: 德, 甲: 行}
+  - {type: variant, offset: 4136, length: 6, content: 亦妙嚴品文也, 甲: ''}
+  - {type: variant, offset: 4146, length: 8, content: 頻呻三昧盧含那身, 甲: ''}
+  - {type: variant, offset: 4158, length: 4, content: 說上華嚴, 甲: ''}
+  - {type: variant, offset: 4197, length: 63, content: 佛在法華會說。昔在華嚴會中。五百聲聞如聾如盲。不見佛境界。不聞圓融法。是也。次云。我今亦令得聞此經入於佛慧。即直至四十年後法華會中皆得授記。是也, 甲: ''}
+  - {type: variant, offset: 4237, length: 16, content: 過去未來現在事。無不了達。故自在無礙, 甲: ''}
+  - {type: variant, offset: 4243, length: 1, content: 貞, 甲: 真}
+  - {type: variant, offset: 4268, length: 1, content: 亦, 甲: ''}
+  - {type: variant, offset: 4325, length: 38, content: 釋曰。即華嚴所說學小乘者。法華會中還得授記。及不在此會亦展轉令與授記是。此云不厭捨也, 甲: ''}
+  - {type: variant, offset: 4358, length: 6, content: 法身在纏之名, 甲: ''}
+  - {type: variant, offset: 4369, length: 2, content: 藏識, 甲: ''}
+  - {type: variant, offset: 4369, length: 1, content: 鈍, 甲: 闇鈍}
+  - {type: variant, offset: 4381, length: 13, content: 有執真如與賴耶體別者。是惡慧, 甲: ''}
+  - {type: variant, offset: 4389, length: 1, content: 我, 甲: ''}
+  - {type: variant, offset: 4394, length: 1, content: 疑, 甲: 凝}
+  - {type: variant, offset: 4414, length: 15, content: 指鐶等喻賴耶。金喻真如。都名如來藏, 甲: ''}
+  - {type: variant, offset: 4440, length: 1, content: 去TW48n2015_p0408c04, 大: 云}
+  - {type: variant, offset: 4451, length: 1, content: 翳, 甲: 醫}
+  - {type: variant, offset: 4462, length: 1, content: 人, 甲: 入}
+  - {type: variant, offset: 4476, length: 13, content: 如上所引。佛本出世只為此事也, 甲: ''}
+  - {type: variant, offset: 4477, length: 2, content: 面向, 甲: 向面}
+  - {type: variant, offset: 4489, length: 1, content: 彼, 甲: 又}
+  - {type: variant, offset: 4493, length: 1, content: 信, 甲: 但信}
+  - {type: variant, offset: 4533, length: 1, content: 㮈, 甲: 柰}
+  - {type: variant, offset: 4552, length: 2, content: 垢淨, 甲: 障}
+  - {type: variant, offset: 4555, length: 4, content: 如羊車也, 甲: ''}
+  - {type: variant, offset: 4569, length: 4, content: 如鹿車也, 甲: ''}
+  - {type: variant, offset: 4584, length: 4, content: 如牛車也, 甲: ''}
+  - {type: variant, offset: 4600, length: 2, content: 性自, 甲: 自性}
+  - {type: variant, offset: 4601, length: 22, content: 此上三車皆是宅中。指云在門外者。以喻權教三乘云云, 甲: ''}
+  - {type: variant, offset: 4690, length: 40, content: 究竟一乘。如四衢道中白牛車也。權教牛車大乘與實教白牛車一乘不同者。三十餘本經論。具有明文, 甲: ''}
+  - {type: variant, offset: 4696, length: 1, content: 故, 甲: 故名}
+  - {type: variant, offset: 4719, length: 1, content: 祛, 大: 袪}
+  - {type: variant, offset: 4764, length: 1, content: 只, 甲: ''}
+  - {type: variant, offset: 4799, length: 1, content: 許, 甲: 計}
+  - {type: variant, offset: 4804, length: 24, content: 法華且收二乘。至涅槃經方普收六道。會權入實。須漸次故也, 甲: ''}
+  - {type: variant, offset: 4811, length: 1, content: 許, 甲: 計}
+  - {type: variant, offset: 4846, length: 23, content: 法華涅槃。是漸教中之終極。與華嚴等頓教。深淺無異。都為, 甲: 此上當}
+  - {type: variant, offset: 4852, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 4874, length: 1, content: 心, 甲: 體}
+  - {type: variant, offset: 4880, length: 4, content: 如上所敘, 甲: ''}
+  - {type: variant, offset: 4893, length: 1, content: 有, 甲: 莫}
+  - {type: variant, offset: 4972, length: 1, content: 也, 甲: 之}
+  - {type: variant, offset: 4985, length: 1, content: 耳, 甲: ''}
+  - {type: variant, offset: 5028, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 5034, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 5137, length: 1, content: 等, 甲: ''}
+  - {type: variant, offset: 5154, length: 1, content: 今, 甲: 余今}
+  - {type: variant, offset: 5161, length: 2, content: 達摩, 甲: 達磨}
+  - {type: variant, offset: 5355, length: 2, content: 威儀, 甲: 威義}
+  - {type: variant, offset: 5357, length: 4, content: 行住坐臥, 甲: ''}
+  - {type: variant, offset: 5374, length: 2, content: 印身, 甲: 印可}
+  - {type: variant, offset: 5380, length: 1, content: 答, 甲: 達}
+  - {type: variant, offset: 5401, length: 1, content: 不, 甲: ''}
+  - {type: variant, offset: 5552, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 5571, length: 14, content: 如一富貴人端正多智自在宅中住, 甲: 如大宅主在自宅中住}
+  - {type: variant, offset: 5600, length: 2, content: 中人, 甲: 主}
+  - {type: variant, offset: 5607, length: 11, content: 論云。依本覺故而有不覺也, 甲: ''}
+  - {type: variant, offset: 5628, length: 18, content: 法爾有夢。論云。依不覺故生三種相。此是初一, 甲: 主夢}
+  - {type: variant, offset: 5672, length: 1, content: 別, 甲: ''}
+  - {type: variant, offset: 5676, length: 5, content: 在他鄉貧苦, 甲: ''}
+  - {type: variant, offset: 5682, length: 1, content: 見, 甲: ''}
+  - {type: variant, offset: 5687, length: 1, content: 事, 甲: ''}
+  - {type: variant, offset: 5706, length: 1, content: 正, 甲: ''}
+  - {type: variant, offset: 5711, length: 1, content: 必, 甲: ''}
+  - {type: variant, offset: 5719, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 5721, length: 1, content: 知, 甲: 故知}
+  - {type: variant, offset: 5739, length: 4, content: 他鄉貧苦, 甲: ''}
+  - {type: variant, offset: 5787, length: 5, content: 此是三毒。如, 甲: ''}
+  - {type: variant, offset: 5793, length: 4, content: 在他鄉所, 甲: ''}
+  - {type: variant, offset: 5802, length: 1, content: 亦, 甲: 亦生}
+  - {type: variant, offset: 5805, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 5855, length: 1, content: 彼, 甲: 被}
+  - {type: variant, offset: 5862, length: 1, content: 因, 甲: 布德}
+  - {type: variant, offset: 5867, length: 2, content: 舉薦, 甲: ''}
+  body: []
+  back: []
+hash: sha256:dd91bd87cc40857d89a46631cfc787f174bb1d80319da750174854ae2a80d069
