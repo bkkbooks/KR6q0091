@@ -19,98 +19,50 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6q0091_000-T.yaml, hash: 'sha256:4db890cd9d85d060f7a9a76aebbc0700bde690c56951f287709012a48b6d0d1a'}
+  - {seq: 0, filename: KR6q0091_000-T.yaml, hash: 'sha256:2b569ea72b9c9b04fe1d1ad219340aa4d2e6f383733551c958404c4b48c45c08'}
   - {seq: 2, filename: KR6q0091_002-T.yaml, hash: 'sha256:5f5aefe20072c19b59a808d559124d45784322a229f0224ae0c9196865f07cb5'}
   - {seq: 3, filename: KR6q0091_003-T.yaml, hash: 'sha256:ba22f6626ae2b325873efbb1139dd8850c1931035ad0cdc670be4054b81c1877'}
   - {seq: 4, filename: KR6q0091_004-T.yaml, hash: 'sha256:a0117f1e53b3ddc51af53414e9ac394eec12fb68208d336da53bb2081e66c4d9'}
   - {seq: 5, filename: KR6q0091_005-T.yaml, hash: 'sha256:04f64e59bdcd2ab6a42f4cd15be21048111a83ff79d2bfc85e679c19fcb7a681'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0091_000-T.markers.yaml, hash: 'sha256:5faafb61522ff6a6670b1bbfbb6bd87c9a8d95c580b755805fcd08e6afa31519'}
-  - {seq: 2, role: markers, filename: assets/KR6q0091_002-T.markers.yaml, hash: 'sha256:4a33158d905919a273b06724af87fbd8b6c0768ab1808c8d76c5d010bffed808'}
-  - {seq: 3, role: markers, filename: assets/KR6q0091_003-T.markers.yaml, hash: 'sha256:0e41441098bd2b9de421a07095f2c3c123f8d7047851d78194c2e84e1c559964'}
-  - {seq: 4, role: markers, filename: assets/KR6q0091_004-T.markers.yaml, hash: 'sha256:e8fc9c5d31a7d31e96fe9ac83a4d024e12e07ab77451078a30154830f8aeff5d'}
-  - {seq: 5, role: markers, filename: assets/KR6q0091_005-T.markers.yaml, hash: 'sha256:272da14bb66a6e46d6da0723e25963105f9f781ca4eca82a87ce6e6254d896e8'}
+  - {seq: 0, role: markers, filename: assets/KR6q0091_000-T.markers.yaml, hash: 'sha256:a8fad111241e03e5293eace388935411c603f75200b3e57d6a0dd9bbbd0719e3'}
+  - {seq: 2, role: markers, filename: assets/KR6q0091_002-T.markers.yaml, hash: 'sha256:a74fe4969c5ac4712a9374e4a99922c892acf3c081c991dbcf9d60266eba050d'}
+  - {seq: 3, role: markers, filename: assets/KR6q0091_003-T.markers.yaml, hash: 'sha256:4b72a58a90b3372f2ceb817bbac10b11abf92dfe16e7f7305889b591c55f4411'}
+  - {seq: 4, role: markers, filename: assets/KR6q0091_004-T.markers.yaml, hash: 'sha256:988ac52d6c08b07b63be997ae617d13b48498777120f89a4322e71c87fbc3c8e'}
+  - {seq: 5, role: markers, filename: assets/KR6q0091_005-T.markers.yaml, hash: 'sha256:5070b770df615c41409f15890539e11c7696b3a7b00eb7c66c6d91295a181296'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6q0091_T_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-1, span: [front, 0, 0]}
   label: 重刻禪源詮序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0091_T_000-mulu-2
-    span:
-    - front
-    - 343
-    - 343
+- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-2, span: [front, 343, 343]}
   label: 重刻禪源詮序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0091_T_000-mulu-3
-    span:
-    - front
-    - 868
-    - 868
+- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-3, span: [front, 868, 868]}
   label: 重刻禪源詮序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6q0091_T_000-mulu-4
-    span:
-    - front
-    - 1330
-    - 1330
+- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-4, span: [front, 1330, 1330]}
   label: 禪源諸詮集都序敘
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6q0091_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 4987
+- ref: {seq: 2, marker_id: KR6q0091_T_001a-juan-start, span: [body, 0, 4987]}
   label: '禪源諸詮集都序卷上之一
 
     亦名禪那理行諸詮集'
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6q0091_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 5850
+- ref: {seq: 3, marker_id: KR6q0091_T_001b-juan-start, span: [body, 0, 5850]}
   label: 禪源諸詮集都序卷上之二
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6q0091_T_002a-juan-start
-    span:
-    - body
-    - 0
-    - 6019
+- ref: {seq: 4, marker_id: KR6q0091_T_002a-juan-start, span: [body, 0, 6019]}
   label: 禪源諸詮集都序卷下之一
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6q0091_T_002b-juan-start
-    span:
-    - body
-    - 0
-    - 3037
+- ref: {seq: 5, marker_id: KR6q0091_T_002b-juan-start, span: [body, 0, 3037]}
   label: 禪源諸詮集都序卷下之二
   type: juan
   level: 1
-hash: sha256:9afc572b32ba5961bab89055ecd5945ec58b14697ddb5a495438209001a2d568
+hash: sha256:5530e7332599de5039419fa308deaa18b55377b8f9c67588741b4fa86777eb5c
