@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0091/v1
 canonical_location: https://kanripo.org/bkk/KR6q0091/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 禪源諸詮集都序
   identifiers:
@@ -18,55 +18,112 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 大, label: 大, source_xml_id: wit.orig}
-- {short: 甲, label: 甲, source_xml_id: wit2}
-- {short: 北藏-CB, label: 北藏-CB, source_xml_id: wit4}
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: 北藏-CB
+  label: 北藏-CB
+  source_xml_id: wit4
 assets:
   parts:
-  - {seq: 0, filename: KR6q0091_000.yaml, hash: 'sha256:2b569ea72b9c9b04fe1d1ad219340aa4d2e6f383733551c958404c4b48c45c08'}
-  - {seq: 2, filename: KR6q0091_002.yaml, hash: 'sha256:5f5aefe20072c19b59a808d559124d45784322a229f0224ae0c9196865f07cb5'}
-  - {seq: 3, filename: KR6q0091_003.yaml, hash: 'sha256:ba22f6626ae2b325873efbb1139dd8850c1931035ad0cdc670be4054b81c1877'}
-  - {seq: 4, filename: KR6q0091_004.yaml, hash: 'sha256:a0117f1e53b3ddc51af53414e9ac394eec12fb68208d336da53bb2081e66c4d9'}
-  - {seq: 5, filename: KR6q0091_005.yaml, hash: 'sha256:04f64e59bdcd2ab6a42f4cd15be21048111a83ff79d2bfc85e679c19fcb7a681'}
+  - {seq: 0, filename: KR6q0091_000.yaml, hash: 'sha256:51234e443d010a79d1d3c6b3831286d40abd972b249acb4d9ce68eefb3088c26'}
+  - {seq: 2, filename: KR6q0091_002.yaml, hash: 'sha256:24d344800f02f38521a7d3f5755075c14630e9c9ee32f56fa04512de6b525546'}
+  - {seq: 3, filename: KR6q0091_003.yaml, hash: 'sha256:f4d092068d2c6a39f9c31dd49fd5ee12ee213d5e8a53ff4f35d304454182a13b'}
+  - {seq: 4, filename: KR6q0091_004.yaml, hash: 'sha256:a10b5df0870d32b0fc483b99093bbfb4e8c2f2d6cf30b4eacc9fffdbd5707ddf'}
+  - {seq: 5, filename: KR6q0091_005.yaml, hash: 'sha256:21a63013b00c0262f6f40d30904ef0306c1a9e4a7d23c0a8f8d30f0646af2ccd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0091_000.markers.yaml, hash: 'sha256:5dcd6ec6dcc124265f4ef4ad3eec24cd7fd4d10bbe7af3bf0d7f3d39307302d6'}
-  - {seq: 2, role: markers, filename: assets/KR6q0091_002.markers.yaml, hash: 'sha256:4ab6dc70b3c2dae8839c2c19f6699737971ac0662a5f8c0bba60bf82deb0b837'}
-  - {seq: 3, role: markers, filename: assets/KR6q0091_003.markers.yaml, hash: 'sha256:958916da9e7b20ad9608293c38bbf9524dffcbe7ae133f2f38ae264a722727ea'}
-  - {seq: 4, role: markers, filename: assets/KR6q0091_004.markers.yaml, hash: 'sha256:50072a9f165e7526746d8f52bc1ebc5b147ea71812581a26e53dc32a0a015bad'}
-  - {seq: 5, role: markers, filename: assets/KR6q0091_005.markers.yaml, hash: 'sha256:8f93245f8b258545de23c36c6db1fb44778873b83a965f446c323b22be0a3809'}
+  - {seq: 0, role: markers, filename: assets/KR6q0091_000.markers.yaml, hash: 'sha256:b94ceb28276714d9218bbeb6d3b9faded62609363b96f515bb4e9b466e39e9ed'}
+  - {seq: 2, role: markers, filename: assets/KR6q0091_002.markers.yaml, hash: 'sha256:c4b961b16cd115c77213684b9f82ca1cd9872258f81ac04385a8e1ee741a3b41'}
+  - {seq: 3, role: markers, filename: assets/KR6q0091_003.markers.yaml, hash: 'sha256:de8452a3e2d9d26a406bec3493339a27713811b61090a92d486dd98f26e70ed7'}
+  - {seq: 4, role: markers, filename: assets/KR6q0091_004.markers.yaml, hash: 'sha256:c6489a81f49adf489d238180f190c6047989bdc44930f67126692d003515f805'}
+  - {seq: 5, role: markers, filename: assets/KR6q0091_005.markers.yaml, hash: 'sha256:171b4bea613f66e0aa13065f4c18980fe835dacdeddc823e1ebf768bd33c904f'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-1, span: [front, 0, 0]}
+- ref:
+    seq: 0
+    marker_id: KR6q0091_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
   label: 重刻禪源詮序
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-2, span: [front, 343, 343]}
+- ref:
+    seq: 0
+    marker_id: KR6q0091_T_000-mulu-2
+    span:
+    - front
+    - 343
+    - 343
   label: 重刻禪源詮序
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-3, span: [front, 868, 868]}
+- ref:
+    seq: 0
+    marker_id: KR6q0091_T_000-mulu-3
+    span:
+    - front
+    - 868
+    - 868
   label: 重刻禪源詮序
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6q0091_T_000-mulu-4, span: [front, 1330, 1330]}
+- ref:
+    seq: 0
+    marker_id: KR6q0091_T_000-mulu-4
+    span:
+    - front
+    - 1330
+    - 1330
   label: 禪源諸詮集都序敘
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6q0091_T_001a-juan-start, span: [body, 0, 4987]}
+- ref:
+    seq: 2
+    marker_id: KR6q0091_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 4987
   label: '禪源諸詮集都序卷上之一
 
     亦名禪那理行諸詮集'
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6q0091_T_001b-juan-start, span: [body, 0, 5850]}
+- ref:
+    seq: 3
+    marker_id: KR6q0091_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 5850
   label: 禪源諸詮集都序卷上之二
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6q0091_T_002a-juan-start, span: [body, 0, 6019]}
+- ref:
+    seq: 4
+    marker_id: KR6q0091_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 6019
   label: 禪源諸詮集都序卷下之一
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6q0091_T_002b-juan-start, span: [body, 0, 3037]}
+- ref:
+    seq: 5
+    marker_id: KR6q0091_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 3037
   label: 禪源諸詮集都序卷下之二
   type: juan
   level: 1
-hash: sha256:276456fd1fc3ec98b3a9ddc5c24d92c18a5ba6a1cdd77d731b595cb2e94aa4f1
+hash: sha256:ed6d47bab104e64328ad0cdaa9608d2918e503aa0f5704021a29ee6d3ab97f07
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
